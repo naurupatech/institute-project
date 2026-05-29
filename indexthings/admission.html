@@ -1,0 +1,1708 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>College Admission Page</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    overflow-x:hidden;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+     /* =========================
+       TOP HEADER
+    ========================== */
+
+    .top-header{
+      width:100%;
+      background:#08296d;
+      padding:10px 6%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .top-left,
+    .top-right{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .top-header span,
+    .top-header a{
+      color:#ffffff;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    .top-header i{
+      margin-right:7px;
+    }
+
+    .social-icons{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .social-icons i{
+      transition:0.3s;
+      cursor:pointer;
+      color:white;
+    }
+
+    .social-icons i:hover{
+      transform:translateY(-2px);
+    }
+
+    a{
+    text-decoration:none;
+}
+
+li{
+    list-style:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#ffffff;
+    padding:18px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.logo-area{
+    width:25%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-area img{
+      width:150px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-area h2{
+    font-size:20px;
+    color:#111;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+/* =========================
+   CENTER NAV LINKS
+========================= */
+
+.nav-links{
+    width:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:35px;
+}
+
+.nav-links > li{
+    position:relative;
+}
+
+/* MAIN LINKS */
+
+.nav-links > li > a{
+    color:#08296d;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:0.3s;
+    padding:10px 0;
+    white-space:nowrap;
+}
+
+/* HOVER EFFECT */
+
+.nav-links > li > a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#f2b705;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.nav-links > li:hover > a{
+    color:#f2b705;
+}
+
+.nav-links > li:hover > a::after{
+    width:100%;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.college-dropdown-menu{
+    position:absolute;
+    top:140%;
+    left:0;
+    width:240px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:14px 0;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(15px);
+
+    transition:0.35s;
+}
+
+/* SHOW ON HOVER */
+
+.nav-links li:hover .college-dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+    top:120%;
+}
+
+/* SUB LINKS */
+
+.college-dropdown-menu li a{
+    display:block;
+    padding:14px 24px;
+    color:#08296d;
+    font-size:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.college-dropdown-menu li a:hover{
+    background:#f5f7ff;
+    color:#f2b705;
+    padding-left:32px;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.nav-right{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+.login-btn{
+    background:#08296d;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f2b705;
+    color:#000;
+    transform:translateY(-2px);
+}
+
+.naac{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.naac img{
+     width:100px;
+    height:80px;
+}
+
+.naac span{
+    font-size:15px;
+    font-weight:600;
+    color:#111;
+    white-space:nowrap;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    color:#08296d;
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .nav-links{
+        gap:24px;
+    }
+
+    .nav-links > li > a{
+        font-size:15px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 6%;
+    }
+
+    .logo-area{
+        width:auto;
+    }
+
+    .nav-right{
+        width:auto;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .naac{
+        display:none;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#ffffff;
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        padding:25px 6%;
+        gap:5px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links > li{
+        width:100%;
+    }
+
+    .nav-links > li > a{
+        display:block;
+        width:100%;
+        padding:15px 0;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .college-dropdown-menu{
+        position:relative;
+        width:100%;
+        top:0;
+        left:0;
+        opacity:1;
+        visibility:visible;
+        transform:none;
+        box-shadow:none;
+        border-radius:0;
+        padding:0;
+        margin-top:5px;
+        display:none;
+    }
+
+    .nav-links li:hover .college-dropdown-menu{
+        top:0;
+    }
+
+    .nav-links li.mobile-dropdown-open .college-dropdown-menu{
+        display:block;
+    }
+
+    .college-dropdown-menu li a{
+        padding:14px 18px;
+        background:#f8f9ff;
+        border-radius:10px;
+        margin-bottom:6px;
+    }
+
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.college-admission-main-hero-section{
+    width:100%;
+    min-height:680px;
+    background:#062b67;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    overflow:hidden;
+}
+
+/* LEFT */
+
+.college-admission-hero-left-content{
+    width:48%;
+    padding-left:6%;
+    color:#fff;
+}
+
+.college-admission-hero-small-heading{
+    font-size:22px;
+    color:#f1b50a;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.college-admission-hero-left-content h1{
+    font-size:82px;
+    line-height:1.1;
+    margin-bottom:25px;
+    font-weight:800;
+}
+
+.college-admission-hero-left-content h1 span{
+    color:#f1b50a;
+}
+
+.college-admission-hero-left-content p{
+    font-size:22px;
+    line-height:1.8;
+    color:#e4e4e4;
+    margin-bottom:40px;
+}
+
+/* BUTTONS */
+
+.college-admission-hero-btns{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.college-admission-apply-btn{
+    background:#f1b50a;
+    color:#000;
+    padding:18px 38px;
+    border-radius:14px;
+    font-size:18px;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.college-admission-download-btn{
+    border:2px solid #fff;
+    color:#fff;
+    padding:18px 38px;
+    border-radius:14px;
+    font-size:18px;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.college-admission-apply-btn:hover,
+.college-admission-download-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* RIGHT IMAGE */
+
+.college-admission-hero-right-image{
+    width:52%;
+    height:680px;
+    overflow:hidden;
+    border-top-left-radius:180px;
+    border-bottom-left-radius:180px;
+    border-left:4px solid #f1b50a;
+}
+
+.college-admission-hero-right-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+/* =========================
+   FEATURE SECTION
+========================= */
+
+.college-admission-feature-main-section{
+    width:100%;
+    padding:80px 5%;
+}
+
+.college-admission-feature-grid-layout{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+}
+
+.college-admission-single-feature-card{
+    background:#fff;
+    padding:40px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+    transition:0.4s;
+}
+
+.college-admission-single-feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.college-admission-single-feature-card i{
+    width:90px;
+    height:90px;
+    background:#edf3ff;
+    color:#062b67;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+.college-admission-single-feature-card h3{
+    font-size:24px;
+    color:#062b67;
+    margin-bottom:15px;
+}
+
+.college-admission-single-feature-card p{
+    font-size:16px;
+    line-height:1.7;
+    color:#555;
+}
+
+/* =========================
+   PROCESS SECTION
+========================= */
+
+.college-admission-process-section{
+    width:100%;
+    padding:20px 5% 100px;
+}
+
+.college-admission-process-heading{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.college-admission-process-heading h2{
+    font-size:52px;
+    color:#062b67;
+}
+
+.college-admission-process-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:30px;
+}
+
+.college-admission-process-card{
+    text-align:center;
+    position:relative;
+}
+
+.college-admission-process-icon{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#062b67;
+    border:5px solid #f1b50a;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.college-admission-process-card h3{
+    font-size:24px;
+    color:#062b67;
+    margin-bottom:15px;
+}
+
+.college-admission-process-card p{
+    color:#555;
+    line-height:1.7;
+    font-size:16px;
+}
+
+/* =========================
+   FOOTER CONTACT
+========================= */
+
+.college-admission-footer-contact-box{
+    width:90%;
+    margin:auto;
+    background:#fff8ea;
+    border-radius:25px;
+    padding:40px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:80px;
+}
+
+.college-admission-footer-contact-item{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.college-admission-footer-contact-item i{
+    font-size:34px;
+    color:#062b67;
+}
+
+.college-admission-footer-contact-item h4{
+    font-size:24px;
+    color:#062b67;
+    margin-bottom:6px;
+}
+
+.college-admission-footer-contact-item p{
+    color:#555;
+}
+
+.college-admission-footer-contact-btn{
+    background:#f1b50a;
+    color:#000;
+    padding:18px 36px;
+    border-radius:14px;
+    font-weight:700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1400px){
+
+    .college-admission-feature-grid-layout{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+@media(max-width:1200px){
+
+    .college-admission-navbar-links{
+        gap:22px;
+    }
+
+    .college-admission-hero-left-content h1{
+        font-size:64px;
+    }
+
+    .college-admission-process-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+}
+
+@media(max-width:991px){
+
+    .college-admission-mobile-menu-btn{
+        display:block;
+    }
+
+    .college-admission-navbar-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#fff;
+        flex-direction:column;
+        padding:25px;
+        display:none;
+    }
+
+    .college-admission-navbar-links.active{
+        display:flex;
+    }
+
+    .college-admission-navbar-naac-box{
+        display:none;
+    }
+
+    .college-admission-main-hero-section{
+        flex-direction:column;
+    }
+
+    .college-admission-hero-left-content{
+        width:100%;
+        padding:100px 6% 70px;
+    }
+
+    .college-admission-hero-right-image{
+        width:100%;
+        height:500px;
+        border-radius:0;
+        border:none;
+    }
+
+    .college-admission-feature-grid-layout{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .college-admission-process-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .college-admission-hero-left-content h1{
+        font-size:48px;
+    }
+
+    .college-admission-hero-left-content p{
+        font-size:18px;
+    }
+
+    .college-admission-feature-grid-layout{
+        grid-template-columns:1fr;
+    }
+
+    .college-admission-process-grid{
+        grid-template-columns:1fr;
+    }
+
+    .college-admission-process-heading h2{
+        font-size:40px;
+    }
+
+    .college-admission-footer-contact-box{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .college-admission-navbar{
+        padding:15px 5%;
+    }
+
+    .college-admission-navbar-logo-text h2{
+        font-size:20px;
+    }
+
+    .college-admission-hero-left-content{
+        padding-top:70px;
+    }
+
+    .college-admission-hero-left-content h1{
+        font-size:38px;
+    }
+
+    .college-admission-hero-small-heading{
+        font-size:18px;
+    }
+
+    .college-admission-hero-btns{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .college-admission-apply-btn,
+    .college-admission-download-btn{
+        width:100%;
+        text-align:center;
+    }
+
+}
+
+
+ /* ===================================== */
+/*RESPONSIVE FOOTER */
+/* ===================================== */
+
+.main-footer{
+
+    width:100%;
+
+    background:#08245c;
+
+    padding:50px 7% 18px;
+
+    color:#fff;
+}
+
+/* CONTAINER */
+
+.footer-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:45px;
+
+    flex-wrap:wrap;
+}
+
+
+/* LEFT SIDE */
+
+
+.footer-about{
+
+    flex:1;
+
+    min-width:300px;
+
+    text-align:left;
+}
+
+/* LOGO */
+
+.footer-about img{
+
+    width:155px;
+    height:130px;
+
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    padding:5px;
+}
+
+/* TITLE */
+
+.footer-about h2{
+
+    font-size:30px;
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+    line-height:1.3;
+}
+
+/* TEXT */
+
+.footer-about p{
+
+    font-size:15px;
+
+    line-height:1.7;
+
+    color:#f1f1f1;
+}
+
+/* YELLOW TEXT */
+
+.yellow-text{
+
+    color:#f4d000 !important;
+
+    font-weight:600;
+}
+
+
+/* RIGHT SIDE */
+
+
+.footer-right{
+
+    flex:1.3;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+    min-width:420px;
+}
+
+/* COMMON */
+
+.footer-links,
+.footer-contact,
+.footer-social{
+
+    flex:1;
+}
+
+/* HEADINGS */
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3{
+
+    font-size:21px;
+
+    margin-bottom:18px;
+
+    position:relative;
+}
+
+/* UNDERLINE */
+
+.footer-links h3::after,
+.footer-contact h3::after,
+.footer-social h3::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:45px;
+    height:3px;
+
+    background:#f4d000;
+
+    left:0;
+    bottom:-8px;
+
+    border-radius:20px;
+}
+
+
+/* HELPFUL LINKS */
+
+
+.footer-links ul{
+
+    list-style:none;
+}
+
+.footer-links ul li{
+
+    margin-bottom:12px;
+}
+
+.footer-links ul li a{
+
+    text-decoration:none;
+
+    color:#f1f1f1;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.footer-links ul li a:hover{
+
+    color:#f4d000;
+
+    padding-left:4px;
+}
+
+/* CONTACT */
+
+
+.footer-contact ul{
+
+    list-style:none;
+}
+
+.footer-contact ul li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    margin-bottom:12px;
+
+    line-height:1.6;
+
+    font-size:14px;
+
+    color:#f1f1f1;
+}
+
+/* ICON */
+
+.footer-contact ul li i{
+
+    color:#ff3b3b;
+
+    font-size:15px;
+
+    margin-top:3px;
+}
+
+
+
+/* SOCIAL MEDIA */
+
+
+.footer-social ul{
+
+    list-style:none;
+}
+
+.footer-social ul li{
+
+    margin-bottom:14px;
+}
+
+.footer-social ul li a{
+
+    text-decoration:none;
+
+    color:#f1f1f1;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.footer-social ul li a:hover{
+
+    color:#f4d000;
+
+    padding-left:5px;
+}
+
+
+/* COPYRIGHT */
+
+
+.footer-bottom{
+
+    width:100%;
+
+    border-top:1px solid rgba(255,255,255,0.15);
+
+    margin-top:35px;
+
+    padding-top:14px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    color:#ddd;
+}
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:992px){
+
+    .footer-container{
+
+        flex-direction:column;
+    }
+
+    .footer-right{
+
+        width:100%;
+
+        min-width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .main-footer{
+
+        padding:40px 5% 15px;
+    }
+
+    .footer-about h2{
+
+        font-size:24px;
+    }
+
+    .footer-about p{
+
+        font-size:14px;
+    }
+
+    .footer-right{
+
+        flex-direction:column;
+
+        gap:28px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3,
+    .footer-social h3{
+
+        font-size:20px;
+    }
+
+    .footer-links ul li a,
+    .footer-contact ul li,
+    .footer-social ul li a{
+
+        font-size:14px;
+    }
+
+    
+
+}
+</style>
+</head>
+<body>
+
+            <!-- TOP HEADER -->
+
+  <div class="top-header">
+
+    <div class="top-left">
+
+      <span>
+        <i class="fa-solid fa-phone"></i>
+        +91 8817326967
+      </span>
+
+      <span>
+        <i class="fa-solid fa-envelope"></i>
+        info@cssgiedu.com
+      </span>
+
+    </div>
+
+    <div class="top-right">
+
+      <a href="#">Contact Us</a>
+
+      <div class="social-icons">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-youtube"></i>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+    <!-- LEFT -->
+    <div class="logo-area">
+        <img src="images/collegelogo.jpeg">
+        <h2></h2>
+    </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">About</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutus.html">About ourselves</a></li>
+                <li><a href="aboutinstitue.html">About Institute</a></li>
+                <li><a href="committee.html">Committee</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ourleadership.html">Our Leadership</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="admission.html" >Admission</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Academics</a> 
+            <ul class="college-dropdown-menu">
+                <li><a href="images/program.pdf">Program Offered</a></li>               
+            </ul>
+        </li>
+        
+        <li class="dropdown-parent">
+            <a href="rti.html">RTI</a>            
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Facilities</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="campus.html">campus</a></li>
+                <li><a href="security.html">security</a></li>
+                
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">IQAC</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">About IQAC</a></li>
+                <li><a href="naac.html">NAAC</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+               
+            </ul>
+        </li>
+       
+
+        <li class="dropdown-parent">
+            <a href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Nirf</a>
+            
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">NIRF 2026</a></li> 
+            </ul>
+        </li>
+    </ul>
+
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+        <div class="naac">
+            <img src="images/naaclogo.png">
+            <span></span>
+        </div>
+
+        <div class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+};
+
+/* =========================
+   MOBILE DROPDOWN
+========================= */
+
+const dropdownParents = document.querySelectorAll(".dropdown-parent");
+
+dropdownParents.forEach((item)=>{
+
+    item.addEventListener("click", function(){
+
+        if(window.innerWidth <= 991){
+            this.classList.toggle("mobile-dropdown-open");
+        }
+
+    });
+
+});
+
+</script>
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="college-admission-main-hero-section">
+
+    <!-- LEFT -->
+
+    <div class="college-admission-hero-left-content">
+
+        <div class="college-admission-hero-small-heading">
+            SHAPE YOUR FUTURE WITH US
+        </div>
+
+        <h1>
+            ADMISSIONS <br>
+            OPEN <span>2025-26</span>
+        </h1>
+
+        <p>
+            Join a vibrant academic community that inspires you
+            to learn, grow and succeed.
+        </p>
+
+        <div class="college-admission-hero-btns">
+
+            <a href="admissionform.html" class="college-admission-apply-btn">
+                Apply Online
+            </a>
+
+            <a href="images/offlineform.pdf" class="college-admission-download-btn">
+                Download Prospectus
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="college-admission-hero-right-image">
+
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1974&auto=format&fit=crop">
+
+    </div>
+
+</section>
+
+<!-- =========================
+     FEATURES
+========================= -->
+
+<section class="college-admission-feature-main-section">
+
+    <div class="college-admission-feature-grid-layout">
+
+        <div class="college-admission-single-feature-card">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <h3>Quality Education</h3>
+
+            <p>
+                Industry-oriented curriculum with highly experienced faculty.
+            </p>
+
+        </div>
+
+        <div class="college-admission-single-feature-card">
+
+            <i class="fa-solid fa-building-columns"></i>
+
+            <h3>Infrastructure</h3>
+
+            <p>
+                Smart classrooms, laboratories and advanced facilities.
+            </p>
+
+        </div>
+
+        <div class="college-admission-single-feature-card">
+
+            <i class="fa-solid fa-book-open-reader"></i>
+
+            <h3>Holistic Growth</h3>
+
+            <p>
+                Focus on academics, sports and personality development.
+            </p>
+
+        </div>
+
+        <div class="college-admission-single-feature-card">
+
+            <i class="fa-solid fa-award"></i>
+
+            <h3>Accredited</h3>
+
+            <p>
+                Recognized by UGC and accredited by NAAC with excellence.
+            </p>
+
+        </div>
+
+        <div class="college-admission-single-feature-card">
+
+            <i class="fa-solid fa-users"></i>
+
+            <h3>Placements</h3>
+
+            <p>
+                Excellent placement support with top recruiting companies.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     PROCESS
+========================= -->
+
+<section class="college-admission-process-section">
+
+    <div class="college-admission-process-heading">
+
+        <h2>Admission Process</h2>
+
+    </div>
+
+    <div class="college-admission-process-grid">
+
+        <div class="college-admission-process-card">
+
+            <div class="college-admission-process-icon">
+                <i class="fa-solid fa-user-plus"></i>
+            </div>
+
+            <h3>Register</h3>
+
+            <p>
+                Create your account and start application process.
+            </p>
+
+        </div>
+
+        <div class="college-admission-process-card">
+
+            <div class="college-admission-process-icon">
+                <i class="fa-solid fa-file-arrow-up"></i>
+            </div>
+
+            <h3>Upload Docs</h3>
+
+            <p>
+                Submit all required documents and photographs.
+            </p>
+
+        </div>
+
+        <div class="college-admission-process-card">
+
+            <div class="college-admission-process-icon">
+                <i class="fa-solid fa-credit-card"></i>
+            </div>
+
+            <h3>Pay Fees</h3>
+
+            <p>
+                Securely pay application fees through online payment.
+            </p>
+
+        </div>
+
+        <div class="college-admission-process-card">
+
+            <div class="college-admission-process-icon">
+                <i class="fa-solid fa-list-check"></i>
+            </div>
+
+            <h3>Merit List</h3>
+
+            <p>
+                Candidates are shortlisted according to eligibility.
+            </p>
+
+        </div>
+
+        <div class="college-admission-process-card">
+
+            <div class="college-admission-process-icon">
+                <i class="fa-solid fa-user-check"></i>
+            </div>
+
+            <h3>Admission</h3>
+
+            <p>
+                Complete counseling and confirm your admission.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     CONTACT BOX
+========================= -->
+
+<section class="college-admission-footer-contact-box">
+
+    <div class="college-admission-footer-contact-item">
+
+        <i class="fa-solid fa-headset"></i>
+
+        <div>
+            <h4>Need Help?</h4>
+            <p>Our admission team is here to assist you.</p>
+        </div>
+
+    </div>
+
+    <div class="college-admission-footer-contact-item">
+
+        <i class="fa-solid fa-phone"></i>
+
+        <div>
+            <h4>+91 88173 26967</h4>
+            <p>Call for admission support</p>
+        </div>
+
+    </div>
+
+    <div class="college-admission-footer-contact-item">
+
+        <i class="fa-solid fa-envelope"></i>
+
+        <div>
+            <h4>info@cssgiedu.com</h4>
+            <p>Email your queries anytime</p>
+        </div>
+
+    </div>
+
+    <a href="contact.html" class="college-admission-footer-contact-btn">
+        Contact Us
+    </a>
+
+</section>
+
+<!-- ===================================== -->
+<!-- RESPONSIVE FOOTER -->
+<!-- ===================================== -->
+
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="footer-about">
+
+            <!-- LOGO -->
+
+            <img src="images/collegelogo.jpeg" alt="College Logo">
+
+            <!-- TITLE -->
+
+
+            <h2>
+                Ch.S S Agriculture Institute
+            </h2>
+
+            <!-- TEXT -->
+
+            <p class="yellow-text">
+                (An Autonomous College)
+            </p>
+
+            <p>
+                “B” Grade NAAC Accredited College
+            </p>
+
+            <p>
+               Roxy pull,Gwalior,Madhya Pradesh(474001)
+            </p>
+
+            <p>
+                Affiliated to C.S.J.M University,
+                Kanpur & NCTE Delhi
+            </p>
+
+        </div>
+        <!-- RIGHT SIDE -->
+
+        <div class="footer-right">
+
+            <!-- HELPFUL LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Helpful Links</h3>
+
+                <ul>
+
+                    <li><a href="#">About us</a></li>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Admission</a></li>
+
+                    <li><a href="#">Examination</a></li>
+
+                    <li><a href="#">News & Article</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- GET IN TOUCH -->
+
+            <div class="footer-contact">
+
+                <h3>Get in touch</h3>
+
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ch.S S Agriculture Institute ,Gwalior,Madhya Pradesh(474001)
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        info@cssgiedu.co
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        cssgijaswantnagar@gmail.com
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 88173 26967
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 75666 34015 
+                    </li>
+
+                </ul>
+
+
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-social">
+
+                <h3>Social Media</h3>
+
+                <ul>
+
+                    <li><a href="#">YouTube</a></li>
+
+                    <li><a href="#">Instagram</a></li>
+
+                    <li><a href="#">WhatsApp</a></li>
+
+                    <li><a href="#">Twitter</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        © 2026 Ch. SS Agriculture Institute Gwalior.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+</body>
+</html>

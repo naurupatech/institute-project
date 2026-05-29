@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0, viewport-fit=cover'>
+<title>Ch. Sughar Singh Academy | Committees</title>
+<link href='https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap' rel='stylesheet'>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #1e293b;
+  line-height: 1.5;
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+  a{
+      text-decoration:none;
+      color:inherit;
+    }
+
+    
+       /* =========================
+       TOP HEADER
+    ========================== */
+
+    .top-header{
+      width:100%;
+      background:#08296d;
+      padding:10px 6%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .top-left,
+    .top-right{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .top-header span,
+    .top-header a{
+      color:#ffffff;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    .top-header i{
+      margin-right:7px;
+    }
+
+    .social-icons{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .social-icons i{
+      transition:0.3s;
+      cursor:pointer;
+      color:white;
+    }
+
+    .social-icons i:hover{
+      transform:translateY(-2px);
+    }
+
+    a{
+    text-decoration:none;
+}
+
+li{
+    list-style:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#ffffff;
+    padding:18px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.logo-area{
+    width:25%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-area img{
+      width:150px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-area h2{
+    font-size:20px;
+    color:#111;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+/* =========================
+   CENTER NAV LINKS
+========================= */
+
+.nav-links{
+    width:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:35px;
+}
+
+.nav-links > li{
+    position:relative;
+}
+
+/* MAIN LINKS */
+
+.nav-links > li > a{
+    color:#08296d;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:0.3s;
+    padding:10px 0;
+    white-space:nowrap;
+}
+
+/* HOVER EFFECT */
+
+.nav-links > li > a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#f2b705;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.nav-links > li:hover > a{
+    color:#f2b705;
+}
+
+.nav-links > li:hover > a::after{
+    width:100%;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.college-dropdown-menu{
+    position:absolute;
+    top:140%;
+    left:0;
+    width:240px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:14px 0;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(15px);
+
+    transition:0.35s;
+}
+
+/* SHOW ON HOVER */
+
+.nav-links li:hover .college-dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+    top:120%;
+}
+
+/* SUB LINKS */
+
+.college-dropdown-menu li a{
+    display:block;
+    padding:14px 24px;
+    color:#08296d;
+    font-size:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.college-dropdown-menu li a:hover{
+    background:#f5f7ff;
+    color:#f2b705;
+    padding-left:32px;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.nav-right{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+.login-btn{
+    background:#08296d;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f2b705;
+    color:#000;
+    transform:translateY(-2px);
+}
+
+.naac{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.naac img{
+    width:100px;
+    height:80px;
+}
+
+.naac span{
+    font-size:15px;
+    font-weight:600;
+    color:#111;
+    white-space:nowrap;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    color:#08296d;
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .nav-links{
+        gap:24px;
+    }
+
+    .nav-links > li > a{
+        font-size:15px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 6%;
+    }
+
+    .logo-area{
+        width:auto;
+    }
+
+    .nav-right{
+        width:auto;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .naac{
+        display:none;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#ffffff;
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        padding:25px 6%;
+        gap:5px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links > li{
+        width:100%;
+    }
+
+    .nav-links > li > a{
+        display:block;
+        width:100%;
+        padding:15px 0;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .college-dropdown-menu{
+        position:relative;
+        width:100%;
+        top:0;
+        left:0;
+        opacity:1;
+        visibility:visible;
+        transform:none;
+        box-shadow:none;
+        border-radius:0;
+        padding:0;
+        margin-top:5px;
+        display:none;
+    }
+
+    .nav-links li:hover .college-dropdown-menu{
+        top:0;
+    }
+
+    .nav-links li.mobile-dropdown-open .college-dropdown-menu{
+        display:block;
+    }
+
+    .college-dropdown-menu li a{
+        padding:14px 18px;
+        background:#f8f9ff;
+        border-radius:10px;
+        margin-bottom:6px;
+    }
+
+}
+
+
+    /* HERO */
+
+    .hero{
+      width:100%;
+      min-height:10px;
+      background:
+      linear-gradient(rgba(0,20,60,0.75),rgba(0,20,60,0.75)),
+      url('https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      padding:60px 6%;
+      color:#fff;
+    }
+
+    .hero-content h1{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:16px;
+      max-width:600px;
+      line-height:1.8;
+    }
+    .yellow-about{
+  color:#ffcc00;
+  font-weight:600;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 45px;
+  padding: 60px 0;
+}
+
+.center {
+  text-align: center;
+}
+
+.center h2 {
+  color: #02163d;
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  position: relative;
+  display: inline-block;
+}
+
+.center h2:after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, #f0a126, #e8920e);
+  border-radius: 3px;
+}
+
+.center p {
+  color: #666;
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin: 50px 0 60px;
+}
+
+.box {
+  background: #fff;
+  border: 1px solid rgba(240,161,38,0.1);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+.box:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #f0a126, #e8920e);
+  transform: scaleX(0);
+  transition: transform 0.4s ease;
+}
+
+.box:hover:before {
+  transform: scaleX(1);
+}
+
+.box:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+  border-color: rgba(240,161,38,0.3);
+}
+
+.stat-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 18px;
+  background: linear-gradient(135deg, #fef8ef, #fff6e8);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+  color: #f0a126;
+  transition: all 0.4s ease;
+  border: 1px solid rgba(240,161,38,0.2);
+}
+
+.box:hover .stat-icon {
+  background: linear-gradient(135deg, #f0a126, #e8920e);
+  color: #fff;
+  transform: scale(1.1) rotate(5deg);
+}
+
+.big {
+  font-size: 46px;
+  color: #02163d;
+  font-weight: 800;
+  margin-bottom: 8px;
+  letter-spacing: -1px;
+}
+
+.stat-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.members {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.member {
+  background: #fff;
+  border: 1px solid rgba(240,161,38,0.1);
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  text-align: center;
+  padding: 25px 15px;
+  transition: all 0.4s ease;
+}
+
+.member:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+  border-color: rgba(240,161,38,0.4);
+}
+
+.member img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #f0a126;
+  padding: 3px;
+  transition: all 0.3s ease;
+}
+
+.member:hover img {
+  transform: scale(1.05);
+}
+
+.member h4 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #02163d;
+  margin-bottom: 5px;
+}
+
+.role {
+  color: #f0a126;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 8px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.member p {
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.view {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+.view button {
+  background: linear-gradient(135deg, #02163d, #031f4a);
+  color: #fff;
+  border: none;
+  padding: 14px 45px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(2,22,61,0.25);
+}
+
+.view button:hover {
+  background: linear-gradient(135deg, #f0a126, #e8920e);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(240,161,38,0.4);
+}
+
+.side {
+  background: #fff;
+  border: 1px solid rgba(240,161,38,0.1);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.side-head {
+  background: linear-gradient(135deg, #02163d, #0a2a5a);
+  color: #fff;
+  padding: 18px 24px;
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.side ul {
+  list-style: none;
+}
+
+.side li {
+  padding: 18px 24px;
+  border-bottom: 1px solid rgba(240,161,38,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.side li:hover {
+  background: linear-gradient(90deg, #fef8ef, #fff);
+  color: #f0a126;
+  padding-left: 32px;
+}
+
+.side li span {
+  color: #f0a126;
+  font-weight: 600;
+  transition: transform 0.3s ease;
+}
+
+.side li:hover span {
+  transform: translateX(5px);
+}
+
+.outline {
+  margin: 20px;
+  border: 2px solid #02163d;
+  background: #fff;
+  padding: 12px;
+  width: calc(100% - 40px);
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.outline:hover {
+  background: #02163d;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.about {
+  margin-top: 35px;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid rgba(240,161,38,0.1);
+  border-radius: 24px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.about h3 {
+  color: #02163d;
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.about p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+
+    /* FOOTER */
+
+    footer{
+      background:#071d49;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+@media(max-width:1100px){
+
+  .about-modern-wrapper{
+    grid-template-columns:1fr;
+  }
+
+  .about-left{
+    text-align:center;
+  }
+
+  .modern-stats{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .about-left h2{
+    font-size:28px;
+  }
+
+  .about-center img{
+    height:300px;
+  }
+
+  .modern-stats{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:500px){
+
+  .modern-stats{
+    grid-template-columns:1fr;
+  }
+
+  .about-left h2{
+    font-size:24px;
+  }
+
+}
+    /* RESPONSIVE */
+
+    @media(max-width:992px){
+
+      .about-wrapper{
+        grid-template-columns:1fr;
+      }
+
+      header{
+        justify-content:center;
+        gap:20px;
+      }
+
+      nav{
+        justify-content:center;
+      }
+
+      .hero-content h1{
+        font-size:38px;
+      }
+    }
+
+    @media(max-width:768px){
+
+      .hero{
+        text-align:center;
+        justify-content:center;
+      }
+
+      .hero-content h1{
+        font-size:32px;
+      }
+
+      .section-title{
+        font-size:30px;
+      }
+
+      .logo{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      nav{
+        gap:14px;
+      }
+    }
+
+    @media(max-width:500px){
+
+      .hero-content h1{
+        font-size:26px;
+      }
+
+      .section-title{
+        font-size:24px;
+      }
+
+      .top-bar{
+        justify-content:center;
+        text-align:center;
+      }
+
+      .login-btn{
+        width:100%;
+        text-align:center;
+      }
+    }
+    
+    /* ================= FOOTER ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterMainWrapper{
+    width:100%;
+    background:#072566;
+    color:#fff;
+    padding:30px 6% 14px;
+}
+
+/* FOOTER CONTAINER */
+
+.chSugharSinghEducationalAcademyCompactFooterContentArea{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:35px;
+    text-align: left;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterLeftSection{
+    flex:1.7;
+    min-width:280px;
+}
+
+
+
+.chSugharSinghEducationalAcademyCompactFooterLogoBox img{
+    
+    width:155px;
+    height:130px;
+
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    padding:5px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterInstituteTitle{
+    font-size:28px;
+    line-height:1.3;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterAutonomousText{
+    color:#ffd600;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterDescriptionText{
+    font-size:14px;
+    line-height:1.9;
+    color:#f1f1f1;
+}
+
+/* ================= COMMON COLUMN ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterColumn{
+    flex:1;
+    min-width:160px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterHeading{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:20px;
+    position:relative;
+    display:inline-block;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterHeading::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-7px;
+    width:45px;
+    height:3px;
+    background:#ffd600;
+    border-radius:10px;
+}
+
+/* ================= LINKS ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterLinks{
+    list-style:none;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li{
+    margin-bottom:12px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li a{
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+    transition:0.3s ease;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li a:hover{
+    color:#ffd600;
+    padding-left:4px;
+}
+
+/* ================= CONTACT ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterContactItem{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterContactItem i{
+    color:#ff4a4a;
+    font-size:14px;
+    margin-top:4px;
+}
+
+/* ================= BOTTOM ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterBottomBar{
+    width:100%;
+    border-top:1px solid rgba(255,255,255,0.12);
+    margin-top:28px;
+    padding-top:14px;
+    text-align:center;
+    font-size:13px;
+    color:#f2f2f2;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+    .chSugharSinghEducationalAcademyCompactFooterContentArea{
+        flex-direction:column;
+        gap:28px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .chSugharSinghEducationalAcademyCompactFooterMainWrapper{
+        padding:25px 5% 12px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterInstituteTitle{
+        font-size:23px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterHeading{
+        font-size:18px;
+    }
+
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+    .chSugharSinghEducationalAcademyCompactFooterContentArea{
+        flex-direction:column;
+        gap:28px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .chSugharSinghEducationalAcademyCompactFooterMainWrapper{
+        padding:25px 5% 12px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterInstituteTitle{
+        font-size:23px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterHeading{
+        font-size:18px;
+    }
+
+}    
+
+@media (max-width: 950px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .members {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-premium {
+    height: 280px;
+  }
+  .hero-text-premium h1 {
+    font-size: 42px;
+  }
+  .hero-left, .hero-right {
+    width: 100%;
+  }
+  .hero-left {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  }
+  .hero-right {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    opacity: 0.3;
+  }
+  .hero-text-premium {
+    width: 100%;
+  }
+  
+}
+
+@media (max-width: 600px) {
+  .stats, .members {
+    grid-template-columns: 1fr;
+  }
+  .topflex {
+    flex-direction: column;
+    text-align: center;
+  }
+  .topleft, .topright {
+    justify-content: center;
+  }
+  .hero-text-premium h1 {
+    font-size: 36px;
+  }
+  
+ .contact-item {
+    justify-content: center;
+  }
+}
+</style>
+</head>
+<body>
+        <!-- TOP HEADER -->
+
+  <div class="top-header">
+
+    <div class="top-left">
+
+      <span>
+        <i class="fa-solid fa-phone"></i>
+        +91 8817326967
+      </span>
+
+      <span>
+        <i class="fa-solid fa-envelope"></i>
+        info@cssgiedu.com
+      </span>
+
+    </div>
+
+    <div class="top-right">
+
+      <a href="#">Contact Us</a>
+
+      <div class="social-icons">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-youtube"></i>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+    <!-- LEFT -->
+    <div class="logo-area">
+        <img src="images/collegelogo.jpeg">
+        <h2></h2>
+    </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">About</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutus.html">About ourselves</a></li>
+                <li><a href="aboutinstitue.html">About Institute</a></li>
+                <li><a href="committee.html" style="background-color:blue; color:white;">Committee</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ourleadership.html">Our Leadership</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="admission.html">Admission</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Academics</a> 
+            <ul class="college-dropdown-menu">
+                <li><a href="images/program.pdf">Program Offered</a></li>               
+            </ul>
+        </li>
+        
+        <li class="dropdown-parent">
+            <a href="rti.html">RTI</a>            
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Facilities</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="campus.html">campus</a></li>
+                <li><a href="security.html">security</a></li>
+                
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">IQAC</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">About IQAC</a></li>
+                <li><a href="naac.html">NAAC</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+               
+            </ul>
+        </li>
+       
+
+        <li class="dropdown-parent">
+            <a href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Nirf</a>
+            
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">NIRF 2026</a></li> 
+            </ul>
+        </li>
+    </ul>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+        <div class="naac">
+            <img src="images/naaclogo.png">
+            <span></span>
+        </div>
+
+        <div class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+};
+
+/* =========================
+   MOBILE DROPDOWN
+========================= */
+
+const dropdownParents = document.querySelectorAll(".dropdown-parent");
+
+dropdownParents.forEach((item)=>{
+
+    item.addEventListener("click", function(){
+
+        if(window.innerWidth <= 991){
+            this.classList.toggle("mobile-dropdown-open");
+        }
+
+    });
+
+});
+
+</script>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>About</h1>
+
+    <p>
+  about > <span class="yellow-about">Committee</span>
+</p>
+    </div>
+
+  </section>
+
+<div class='container main'>
+  <div>
+    <div class='center'>
+      <h2>Committees at a Glance</h2>
+      <p>Our committees play a vital role in maintaining smooth functioning.</p>
+    </div>
+
+    <div class='stats'>
+      <div class='box'>
+        <div class='stat-icon'><i class="fas fa-users"></i></div>
+        <div class='big'>12+</div>
+        <div class='stat-label'>Active Committees</div>
+      </div>
+      <div class='box'>
+        <div class='stat-icon'><i class="fas fa-chalkboard-user"></i></div>
+        <div class='big'>50+</div>
+        <div class='stat-label'>Faculty Members</div>
+      </div>
+      <div class='box'>
+        <div class='stat-icon'><i class="fas fa-user-graduate"></i></div>
+        <div class='big'>100+</div>
+        <div class='stat-label'>Student Members</div>
+      </div>
+      <div class='box'>
+        <div class='stat-icon'><i class="fas fa-calendar-check"></i></div>
+        <div class='big'>Year Round</div>
+        <div class='stat-label'>Active Engagement</div>
+      </div>
+    </div>
+
+    <h2 class='center' style="margin: 50px 0 15px;">Governing Body</h2>
+    <div class='members' id='members'></div>
+    <div class='view'><button id="viewFullBtn">View Full Governing Body →</button></div>
+  </div>
+
+  <div>
+    <div class='side'>
+      <div class='side-head'><i class="fas fa-layer-group" style="margin-right: 8px;"></i> Committee Categories</div>
+      <ul>
+        <li>Academic Committees <span>→</span></li>
+        <li>Administrative Committees <span>→</span></li>
+        <li>Student Welfare Committees <span>→</span></li>
+        <li>Cells & Specialized Committees <span>→</span></li>
+        <li>Grievance & Redressal Committees <span>→</span></li>
+      </ul>
+      <button class='outline' id="viewAllBtn">View All Committees →</button>
+    </div>
+
+    <div class='about'>
+      <h3><i class="fas fa-info-circle" style="color: #f0a126; margin-right: 8px;"></i> About Our Committees</h3>
+      <p>Our committees are formed to ensure participation, transparency and efficiency in various academic and administrative activities. Each committee works dedicatedly toward institutional growth and student welfare.</p>
+      <button class='outline' id="learnMoreBtn">Learn More →</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- ================= FOOTER START ================= -->
+
+<footer class="chSugharSinghEducationalAcademyCompactFooterMainWrapper">
+
+    <div class="chSugharSinghEducationalAcademyCompactFooterContentArea">
+
+        <!-- LEFT SECTION -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterLeftSection">
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterLogoBox">
+                <img src="images/collegelogo.jpeg" alt="">
+            </div>
+
+            <h1 class="chSugharSinghEducationalAcademyCompactFooterInstituteTitle">
+                Ch.S S Agriculture Institute
+            </h1>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterAutonomousText">
+                (An Autonomous College)
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterDescriptionText">
+                “B” Grade NAAC Accredited College <br>
+                 <br>
+                Affiliated to C.S.J.M University,
+                Kanpur & NCTE Delhi
+            </div>
+
+        </div>
+
+        <!-- HELPFUL LINKS -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Helpful Links
+            </h3>
+
+            <ul class="chSugharSinghEducationalAcademyCompactFooterLinks">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Admission</a></li>
+                <li><a href="#">Examination</a></li>
+                <li><a href="#">News & Article</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Get in touch
+            </h3>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>
+                  
+                        Ch.S S Agriculture Institute ,Gwalior,Madhya Pradesh(474001)
+                </span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@cssgiedu.co</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-envelope"></i>
+                <span>cssgijaswantnagar@gmail.com</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 88173 26967</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 75666 34015</span>
+            </div>
+
+        </div>
+
+        <!-- SOCIAL -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Social Media
+            </h3>
+
+            <ul class="chSugharSinghEducationalAcademyCompactFooterLinks">
+                <li><a href="#">YouTube</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">WhatsApp</a></li>
+                <li><a href="#">Twitter</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="chSugharSinghEducationalAcademyCompactFooterBottomBar">
+        © 2026 Ch.S S Agriculture Insitute. All Rights Reserved.
+    </div>
+
+</footer>
+
+<script>
+const membersData = [
+  { name: "Dr. R. K. Sharma", role: "Chairman", desc: "Overall supervision and strategic guidance", img: "https://randomuser.me/api/portraits/men/32.jpg" },
+  { name: "Prof. Meena Verma", role: "Vice Chairperson", desc: "Academic excellence & research oversight", img: "https://randomuser.me/api/portraits/women/68.jpg" },
+  { name: "Dr. Sanjay Maheshwari", role: "Secretary", desc: "Administrative coordination & planning", img: "https://randomuser.me/api/portraits/men/45.jpg" },
+  { name: "Prof. D.P. Singh", role: "Treasurer", desc: "Financial management & budget allocation", img: "https://randomuser.me/api/portraits/men/52.jpg" },
+  { name: "Dr. Neha Mathur", role: "Member", desc: "Student welfare & development programs", img: "https://randomuser.me/api/portraits/women/42.jpg" }
+];
+
+const membersContainer = document.getElementById('members');
+if (membersContainer) {
+  membersData.forEach(member => {
+    membersContainer.innerHTML += `
+      <div class='member'>
+        <img src='${member.img}' alt='${member.name}'>
+        <h4>${member.name}</h4>
+        <div class='role'>${member.role}</div>
+        <p>${member.desc}</p>
+      </div>
+    `;
+  });
+}
+
+document.getElementById('viewFullBtn')?.addEventListener('click', () => {
+  alert("📋 View full governing body details with all committee members and their portfolios.");
+});
+document.getElementById('viewAllBtn')?.addEventListener('click', () => {
+  alert("📚 Complete list of all committee categories and their detailed charters.");
+});
+document.getElementById('learnMoreBtn')?.addEventListener('click', () => {
+  alert("ℹ️ Our committees ensure participatory governance, transparency, and continuous improvement.");
+});
+document.querySelector('.login-portal-btn')?.addEventListener('click', () => {
+  alert("🔐 Login Portal: Access student/faculty dashboard.");
+});
+document.querySelectorAll('.side li').forEach(item => {
+  item.addEventListener('click', () => {
+    const category = item.childNodes[0].textContent.trim();
+    alert(`📁 ${category} - Detailed information will be displayed.`);
+  });
+});
+document.querySelectorAll('.topright span').forEach(span => {
+  span.addEventListener('click', (e) => {
+    const text = span.innerText.trim();
+    if(text.includes('Downloads')) alert("📥 Download section will open soon.");
+    else if(text.includes('Registration')) alert("📝 Online registration portal coming soon.");
+    else if(text.includes('Student Login')) alert("🔐 Student login portal redirect.");
+    else if(text.includes('facebook') || text.includes('instagram') || text.includes('whatsapp') || text.includes('youtube')) {
+      alert(`📱 Follow us on ${text} for updates!`);
+    }
+  });
+});
+document.querySelectorAll('.footer-col ul li a, .social-icons-footer a').forEach(el => {
+  el.addEventListener('click', (e) => {
+    e.preventDefault();
+    alert("🔗 More information will be available soon.");
+  });
+});
+</script>
+</body>
+</html>

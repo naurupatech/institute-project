@@ -1,0 +1,4341 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Ch. Sughar Singh Educational Academy</title>
+
+  <!-- GOOGLE FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  
+  <link rel="stylesheet" type="text/css" href="css/index.css"/>
+  
+  <style>
+      /*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 22 May, 2026, 12:33:09 AM
+    Author     : harmeet singh
+*/
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7ff;
+    min-height:100vh;
+}
+
+a{
+    text-decoration:none;
+}
+
+li{
+    list-style:none;
+}
+
+
+    /* =========================
+       TOP HEADER
+    ========================== */
+
+    .top-header{
+      width:100%;
+      background:#08296d;
+      padding:10px 6%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .top-left,
+    .top-right{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .top-header span,
+    .top-header a{
+      color:#ffffff;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    .top-header i{
+      margin-right:7px;
+    }
+
+    .social-icons{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .social-icons i{
+      transition:0.3s;
+      cursor:pointer;
+      color:white;
+    }
+
+    .social-icons i:hover{
+      transform:translateY(-2px);
+    }
+
+    a{
+    text-decoration:none;
+}
+
+li{
+    list-style:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#ffffff;
+    padding:18px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.logo-area{
+    width:25%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-area img{
+    width:150px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-area h2{
+    font-size:20px;
+    color:#111;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+/* =========================
+   CENTER NAV LINKS
+========================= */
+
+.nav-links{
+    width:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:35px;
+}
+
+.nav-links > li{
+    position:relative;
+}
+
+/* MAIN LINKS */
+
+.nav-links > li > a{
+    color:#08296d;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:0.3s;
+    padding:10px 0;
+    white-space:nowrap;
+}
+
+/* HOVER EFFECT */
+
+.nav-links > li > a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#f2b705;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.nav-links > li:hover > a{
+    color:#f2b705;
+}
+
+.nav-links > li:hover > a::after{
+    width:100%;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.college-dropdown-menu{
+    position:absolute;
+    top:140%;
+    left:0;
+    width:240px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:14px 0;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(15px);
+
+    transition:0.35s;
+}
+
+/* SHOW ON HOVER */
+
+.nav-links li:hover .college-dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+    top:120%;
+}
+
+/* SUB LINKS */
+
+.college-dropdown-menu li a{
+    display:block;
+    padding:14px 24px;
+    color:#08296d;
+    font-size:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.college-dropdown-menu li a:hover{
+    background:#f5f7ff;
+    color:#f2b705;
+    padding-left:32px;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.nav-right{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:10px ;
+}
+
+.login-btn{
+    background:#08296d;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f2b705;
+    color:#000;
+    transform:translateY(-2px);
+}
+.result-btn{
+    background:#08296d;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;}
+.result-btn:hover{
+    background:#f2b705;
+    color:#000;
+    transform:translateY(-2px);
+}
+.naac{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-right: -50px;
+}
+
+.naac img{
+    width:100px;
+    height:80px;
+}
+
+.naac span{
+    font-size:15px;
+    font-weight:600;
+    color:#111;
+    white-space:nowrap;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    color:#08296d;
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .nav-links{
+        gap:24px;
+    }
+
+    .nav-links > li > a{
+        font-size:15px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 6%;
+    }
+
+    .logo-area{
+        width:auto;
+    }
+
+    .nav-right{
+        width:auto;
+        margin-right: 10px;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .naac{
+        display:none;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#ffffff;
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        padding:25px 6%;
+        gap:5px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links > li{
+        width:100%;
+    }
+
+    .nav-links > li > a{
+        display:block;
+        width:100%;
+        padding:15px 0;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .college-dropdown-menu{
+        position:relative;
+        width:100%;
+        top:0;
+        left:0;
+        opacity:1;
+        visibility:visible;
+        transform:none;
+        box-shadow:none;
+        border-radius:0;
+        padding:0;
+        margin-top:5px;
+        display:none;
+    }
+
+    .nav-links li:hover .college-dropdown-menu{
+        top:0;
+    }
+
+    .nav-links li.mobile-dropdown-open .college-dropdown-menu{
+        display:block;
+    }
+
+    .college-dropdown-menu li a{
+        padding:14px 18px;
+        background:#f8f9ff;
+        border-radius:10px;
+        margin-bottom:6px;
+    }
+
+}
+
+
+
+    /* =========================
+       HERO SECTION
+    ========================== */
+
+    .hero{
+      width:100%;
+      min-height:calc(100vh - 120px);
+
+      background:
+      linear-gradient(
+      to right,
+      rgba(255,255,255,0.94) 10%,
+      rgba(255,255,255,0.83) 25%,
+      rgba(255,255,255,0.35) 48%,
+      rgba(255,255,255,0.08) 72%,
+      rgba(255,255,255,0.02) 100%
+      ),
+
+      url('https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=2070&auto=format&fit=crop') center/cover no-repeat;
+
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+
+      display:flex;
+      align-items:center;
+
+      padding:60px 6%;
+      position:relative;
+    }
+
+    .hero-content{
+      max-width:560px;
+    }
+
+    .welcome-text{
+      color:#d89f05;
+      font-size:24px;
+      font-weight:500;
+      margin-bottom:18px;
+      padding-left:50px;
+      position:relative;
+    }
+
+    .welcome-text::before{
+      content:'';
+      position:absolute;
+      left:0;
+      top:50%;
+      transform:translateY(-50%);
+      width:36px;
+      height:3px;
+      background:#d89f05;
+      border-radius:10px;
+    }
+
+    .hero-content h1{
+      font-size:62px;
+      line-height:1.05;
+      color:#08296d;
+      font-weight:800;
+      margin-bottom:18px;
+    }
+
+    .hero-content h3{
+      font-size:25px;
+      color:#000;
+      margin-bottom:18px;
+      font-weight:700;
+    }
+
+    .hero-content h2{
+      font-size:34px;
+      color:#08296d;
+      margin-bottom:25px;
+      font-weight:700;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      color:#111;
+      margin-bottom:38px;
+      line-height:1.7;
+    }
+
+    /* =========================
+       BUTTONS
+    ========================== */
+
+    .hero-buttons{
+      display:flex;
+      align-items:center;
+      gap:22px;
+      flex-wrap:wrap;
+    }
+
+    .hero-btn{
+      padding:16px 34px;
+      border-radius:12px;
+      font-size:18px;
+      font-weight:700;
+      transition:0.3s;
+      display:inline-block;
+    }
+
+    .blue-btn{
+      background:#08296d;
+      color:#fff;
+    }
+
+    .blue-btn:hover{
+      background:#f2b705;
+      color:#000;
+      transform:translateY(-3px);
+    }
+
+    .yellow-btn{
+      background:#f2b705;
+      color:#000;
+    }
+
+    .yellow-btn:hover{
+      background:#08296d;
+      color:#fff;
+      transform:translateY(-3px);
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================== */
+
+    @media(max-width:1200px){
+
+      .hero-content h1{
+        font-size:54px;
+      }
+
+      .hero-content h2{
+        font-size:30px;
+      }
+
+    }
+
+    @media(max-width:1024px){
+
+      .nav-links{
+        position:absolute;
+        top:100%;
+        left:-100%;
+        width:100%;
+        background:#ffffff;
+        flex-direction:column;
+        align-items:flex-start;
+        padding:30px 6%;
+        gap:24px;
+        box-shadow:0 10px 25px rgba(0,0,0,0.08);
+        transition:0.4s;
+      }
+
+      .nav-links.active{
+        left:0;
+      }
+
+      .menu-btn{
+        display:block;
+      }
+
+      .naac{
+        display:none;
+      }
+
+      .hero-content h1{
+        font-size:48px;
+      }
+
+      .hero-content h2{
+        font-size:27px;
+      }
+
+      .hero-content p{
+        font-size:18px;
+      }
+
+    }
+
+    @media(max-width:768px){
+
+      .top-header{
+        justify-content:center;
+        text-align:center;
+      }
+
+      .top-left,
+      .top-right{
+        justify-content:center;
+      }
+
+      .navbar{
+        padding:16px 5%;
+      }
+
+      .hero{
+        min-height:auto;
+        padding:80px 5%;
+      }
+
+      .hero-content{
+        max-width:100%;
+      }
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      .hero-content h2{
+        font-size:22px;
+      }
+
+      .hero-content h3{
+        font-size:19px;
+      }
+
+      .hero-content p{
+        font-size:16px;
+      }
+
+      .welcome-text{
+        font-size:20px;
+      }
+
+      .hero-btn{
+        width:100%;
+        text-align:center;
+        font-size:16px;
+      }
+
+    }
+
+    @media(max-width:500px){
+
+      .logo-area h2{
+        font-size:15px;
+      }
+
+      .hero-content h1{
+        font-size:32px;
+      }
+
+      .hero-content h2{
+        font-size:18px;
+      }
+
+      .hero-content h3{
+        font-size:16px;
+      }
+
+      .hero-content p{
+        font-size:14px;
+      }
+
+      .welcome-text{
+        font-size:17px;
+      }
+
+      .hero-buttons{
+        gap:14px;
+      }
+
+      .hero-btn{
+        padding:14px 18px;
+        font-size:15px;
+      }
+
+    }
+
+  
+
+       /* hero bottom bar ke lie yha se css hai sourav bhaiya */
+    /* HERO BOTTOM BAR */
+
+.hero-bottom-bar{
+  width:100%;
+  background:#08245c;
+  padding:22px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:20px;
+
+  /* CURVE EFFECT */
+  border-top-left-radius:80px;
+  border-top-right-radius:80px;
+
+  margin-top:-40px;
+  position:relative;
+  z-index:10;
+}
+
+.bar-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:#fff;
+  flex:1;
+  min-width:180px;
+  justify-content:center;
+  border-right:1px solid rgba(255,255,255,0.2);
+  padding-right:15px;
+}
+
+.bar-box:last-child{
+  border-right:none;
+}
+
+.bar-box i{
+  font-size:28px;
+  color:#f4b400;
+}
+
+.bar-box span{
+  font-size:15px;
+  font-weight:500;
+  line-height:1.4;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .hero-bottom-bar{
+    border-radius:30px 30px 0 0;
+    padding:25px;
+  }
+
+  .bar-box{
+    border-right:none;
+    justify-content:flex-start;
+  }
+
+}
+/* ===================================== */
+/* COMPACT COLLEGE INFO SECTION */
+/* ===================================== */
+
+.college-info-section{
+  width:100%;
+  padding:40px 7%;
+  background:#f5f7fb;
+
+  display:grid;
+  grid-template-columns:0.9fr 2fr;
+  gap:20px;
+}
+
+/* COMMON BOX */
+
+.quick-links-box,
+.latest-notice-box{
+  background:#fff;
+  border-radius:18px;
+  padding:22px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.05);
+}
+
+/* TITLE */
+
+.box-title h2,
+.notice-top h2{
+  font-size:24px;
+  color:#08245c;
+  font-weight:700;
+}
+
+/* QUICK LINKS */
+
+.links-list{
+  margin-top:12px;
+}
+
+.links-list a{
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  text-decoration:none;
+  color:#333;
+
+  padding:12px 0;
+
+  border-bottom:1px solid #eee;
+
+  transition:.3s;
+
+  font-size:14px;
+}
+
+.links-list a:last-child{
+  border:none;
+}
+
+.links-list a i{
+  color:#08245c;
+  font-size:15px;
+  min-width:18px;
+}
+
+.links-list a:hover{
+  color:#08245c;
+  transform:translateX(4px);
+}
+
+/* NOTICE TOP */
+
+.notice-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  margin-bottom:10px;
+}
+
+.notice-top button{
+  padding:8px 15px;
+  border:none;
+  background:#08245c;
+  color:#fff;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.notice-top button:hover{
+  background:#f4b400;
+  color:#111;
+}
+
+/* NOTICE CARD */
+
+.notice-card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:14px 0;
+
+  border-bottom:1px solid #eee;
+
+  transition:.3s;
+}
+
+.notice-card:last-child{
+  border:none;
+}
+
+.notice-card:hover{
+  transform:translateX(4px);
+}
+
+/* LEFT SIDE */
+
+.notice-content{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+}
+
+.notice-icon{
+  width:42px;
+  height:42px;
+  background:#08245c;
+  color:#fff;
+
+  border-radius:10px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:16px;
+
+  flex-shrink:0;
+}
+
+.notice-text h4{
+  font-size:15px;
+  color:#111;
+  margin-bottom:4px;
+  transition:.3s;
+  font-weight:600;
+}
+
+.notice-card:hover h4{
+  color:#08245c;
+}
+
+.notice-text p{
+  color:#777;
+  font-size:12px;
+  line-height:1.5;
+}
+
+/* DATE */
+
+.notice-date{
+  min-width:90px;
+  text-align:right;
+  color:#666;
+  font-size:12px;
+}
+
+/* NEW BADGE */
+
+.notice-text span{
+  background:red;
+  color:#fff;
+
+  font-size:9px;
+
+  padding:3px 7px;
+
+  border-radius:20px;
+
+  margin-left:6px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+  .college-info-section{
+    grid-template-columns:1fr;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .notice-card{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+  .notice-date{
+    text-align:left;
+  }
+
+  .box-title h2,
+  .notice-top h2{
+    font-size:22px;
+  }
+
+  .notice-top{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+  }
+
+}
+/* ===================================== */
+/* ABOUT + GALLERY SECTION */
+/* ===================================== */
+
+.about-gallery-section{
+    width:100%;
+    padding:70px 7%;
+    background:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:50px;
+
+    flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+
+.gallery-side{
+    flex:1;
+    min-width:450px;
+}
+
+/* GALLERY */
+
+.gallery-container{
+    width:100%;
+    height:550px;
+
+    position:relative;
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* SLIDES */
+
+.slide{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    top:0;
+    left:0;
+
+    opacity:0;
+
+    transition:opacity 1s ease-in-out;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+/* OVERLAY */
+
+.gallery-overlay{
+    position:absolute;
+
+    bottom:0;
+    left:0;
+
+    width:100%;
+
+    padding:30px;
+
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,0.8),
+        rgba(0,0,0,0)
+    );
+
+    color:#fff;
+
+    z-index:2;
+}
+
+.gallery-overlay h3{
+  font-weight: 200px;
+  padding-left: 140px;
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.gallery-overlay p{
+  padding-left: 90px;
+    color:#ddd;
+    font-size:15px;
+}
+
+/* RIGHT SIDE */
+
+.about-side{
+    flex:1;
+    min-width:450px;
+}
+
+/* SMALL TITLE */
+
+.small-title{
+  
+    color:#f4b400;
+    font-size:38px;
+    font-weight:600;
+}
+
+/* HEADING */
+
+.about-side h2{
+    font-size:25px;
+    color:#08245c;
+
+    line-height:1.2;
+
+    margin:15px 0 20px;
+}
+
+/* PARAGRAPH */
+
+.about-side p{
+  font-weight: 20px;
+    font-size:16px;
+    line-height:1.9;
+
+    color:#201f1f;
+
+    margin-bottom:18px;
+}
+
+/* BUTTONS */
+
+.about-buttons{
+    display:flex;
+    gap:18px;
+
+    margin-top:30px;
+}
+
+/* APPLY BTN */
+
+.apply-btn{
+    text-decoration:none;
+
+    background:#08245c;
+    color:#fff;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.apply-btn:hover{
+    background:#05193f;
+}
+
+/* EXPLORE BTN */
+
+.explore-btn{
+    text-decoration:none;
+
+    border:2px solid #08245c;
+    color:#08245c;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.explore-btn:hover{
+    background:#08245c;
+    color:#fff;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+    .about-gallery-section{
+        flex-direction:column;
+    }
+
+    .gallery-side,
+    .about-side{
+        min-width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .gallery-container{
+        height:320px;
+    }
+
+    .about-side h2{
+        font-size:32px;
+    }
+
+    .about-side p{
+        font-size:15px;
+    }
+
+    .about-buttons{
+        flex-direction:column;
+    }
+
+}
+/* ===================================== */
+/* OUR COURSES SECTION */
+/* ===================================== */
+
+.courses-section{
+
+    width:100%;
+
+    padding:55px 7%;
+
+    background:#f5f7fb;
+}
+
+/* TITLE */
+
+.courses-title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.courses-title span{
+
+    color:#f4b400;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+.courses-title h2{
+
+    font-size:42px;
+
+    color:#08245c;
+
+    margin:10px 0;
+}
+
+.courses-title p{
+
+    color:#666;
+
+    font-size:15px;
+}
+
+/* GRID */
+
+.courses-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+/* CARD */
+
+.course-card{
+
+    background:#fff;
+
+    padding:30px 25px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:
+    0 8px 22px rgba(0,0,0,0.05);
+
+    transition:.3s;
+
+    border:1px solid transparent;
+}
+
+/* HOVER */
+
+.course-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#08245c;
+}
+
+/* ICON */
+
+.course-icon{
+
+    width:70px;
+    height:70px;
+
+    background:linear-gradient(
+        135deg,
+        #08245c,
+        #0d3b91
+    );
+
+    color:#fff;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    margin:0 auto 20px;
+
+    font-size:28px;
+
+    box-shadow:
+    0 8px 18px rgba(8,36,92,0.15);
+}
+
+/* HEADING */
+
+.course-card h3{
+
+    color:#08245c;
+
+    font-size:22px;
+
+    margin-bottom:12px;
+}
+
+/* TEXT */
+
+.course-card p{
+
+    color:#666;
+
+    line-height:1.7;
+
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .courses-container{
+
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:768px){
+
+    .courses-section{
+
+        padding:45px 5%;
+    }
+
+    .courses-title h2{
+
+        font-size:32px;
+    }
+
+    .courses-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .course-card{
+
+        padding:25px 20px;
+    }
+
+    .course-card h3{
+
+        font-size:20px;
+    }
+
+}
+/* ===================================== */
+/* COMPACT SEMINAR CARD SECTION */
+/* ===================================== */
+
+.seminar-wrapper{
+
+    width:100%;
+
+    padding:50px 7%;
+
+    background:#f4f7fb;
+
+    display:flex;
+    justify-content:center;
+}
+
+/* CARD */
+
+.seminar-card{
+
+    width:100%;
+    max-width:1000px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    padding:45px 35px;
+
+    text-align:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* CORNER DESIGN */
+
+.seminar-card::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    background:#08245c;
+
+    border-radius:50%;
+
+    top:-130px;
+    left:-120px;
+}
+
+.seminar-card::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    background:#f4b400;
+
+    border-radius:50%;
+
+    bottom:-130px;
+    right:-120px;
+}
+
+/* TITLE */
+
+.seminar-card h2{
+
+    font-size:42px;
+
+    color:#08245c;
+
+    margin-bottom:25px;
+
+    position:relative;
+    z-index:2;
+}
+
+/* TAG */
+
+.seminar-tag{
+
+    display:inline-block;
+
+    background:#f4b400;
+
+    color:#fff;
+
+    padding:12px 30px;
+
+    border-radius:12px;
+
+    font-size:24px;
+    font-weight:700;
+
+    margin-bottom:25px;
+
+    position:relative;
+    z-index:2;
+}
+
+/* DATE */
+
+.seminar-card h1{
+
+    font-size:60px;
+
+    color:#08245c;
+
+    margin-bottom:22px;
+
+    line-height:1.2;
+
+    position:relative;
+    z-index:2;
+}
+
+.seminar-card h1 span{
+
+    color:#f4b400;
+}
+
+/* LINE */
+
+.line{
+
+    width:160px;
+    height:4px;
+
+    background:#f4b400;
+
+    margin:0 auto 28px;
+
+    border-radius:20px;
+
+    position:relative;
+    z-index:2;
+}
+
+/* TOPIC */
+
+.seminar-topic{
+
+    max-width:750px;
+
+    margin:auto;
+
+    font-size:24px;
+
+    line-height:1.5;
+
+    color:#08245c;
+
+    font-weight:600;
+
+    position:relative;
+    z-index:2;
+}
+
+.seminar-topic span{
+
+    color:#f4b400;
+}
+
+/* BUTTONS */
+
+.seminar-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-top:35px;
+
+    flex-wrap:wrap;
+
+    position:relative;
+    z-index:2;
+}
+
+/* COMMON BTN */
+
+.register-btn,
+.brochure-btn{
+
+    text-decoration:none;
+
+    padding:14px 28px;
+
+    border-radius:10px;
+
+    font-size:15px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+/* REGISTER */
+
+.register-btn{
+
+    background:#08245c;
+
+    color:#fff;
+}
+
+.register-btn:hover{
+
+    background:#05193f;
+
+    transform:translateY(-4px);
+}
+
+/* BROCHURE */
+
+.brochure-btn{
+
+    background:#f4b400;
+
+    color:#fff;
+}
+
+.brochure-btn:hover{
+
+    background:#f4b400;
+
+    transform:translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .seminar-wrapper{
+        padding:40px 5%;
+    }
+
+    .seminar-card{
+
+        padding:35px 20px;
+    }
+
+    .seminar-card h2{
+        font-size:28px;
+    }
+
+    .seminar-tag{
+
+        font-size:18px;
+
+        padding:10px 22px;
+    }
+
+    .seminar-card h1{
+        font-size:38px;
+    }
+
+    .seminar-topic{
+        font-size:18px;
+    }
+
+    .seminar-buttons{
+        flex-direction:column;
+    }
+
+}
+/* ===================================== */
+/* MODERN VISION SECTION */
+/* ===================================== */
+
+.vision-section{
+
+    width:100%;
+
+    padding:70px 7%;
+
+    background:linear-gradient(
+        to bottom,
+        #f5f7fb,
+        #eef3ff
+    );
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    flex-wrap:wrap;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* BACKGROUND BLUR */
+
+.vision-section::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:350px;
+    height:350px;
+
+    background:rgba(8,36,92,0.08);
+
+    border-radius:50%;
+
+    top:-150px;
+    right:-100px;
+
+    filter:blur(40px);
+}
+
+.vision-section::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    background:rgba(244,180,0,0.12);
+
+    border-radius:50%;
+
+    bottom:-120px;
+    left:-80px;
+
+    filter:blur(40px);
+}
+
+/* LEFT SIDE */
+
+.vision-left{
+
+    flex:0.8;
+
+    min-width:280px;
+
+    position:relative;
+
+    z-index:2;
+}
+
+/* SMALL TAG */
+
+.small-heading{
+
+    color:#f4b400;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+}
+
+/* HEADING */
+
+.vision-left h2{
+
+    font-size:52px;
+
+    color:#08245c;
+
+    line-height:1.15;
+
+    margin:18px 0;
+
+    position:relative;
+}
+
+/* LEFT LINE */
+
+.vision-left h2::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:6px;
+    height:100%;
+
+    background:#f4b400;
+
+    left:-20px;
+    top:0;
+
+    border-radius:20px;
+}
+
+/* TEXT */
+
+.vision-left p{
+
+    font-size:22px;
+
+    color:#333;
+
+    font-weight:500;
+
+    max-width:350px;
+}
+
+/* RIGHT SIDE */
+
+.vision-right{
+
+    flex:1.5;
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    position:relative;
+
+    z-index:2;
+}
+
+/* CARD */
+
+.vision-card{
+
+    flex:1;
+
+    min-width:300px;
+
+    background:rgba(255,255,255,0.7);
+
+    backdrop-filter:blur(14px);
+
+    padding:35px 30px;
+
+    border-radius:28px;
+
+    border:1px solid rgba(255,255,255,0.4);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.05);
+
+    transition:.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* SHINE EFFECT */
+
+.vision-card::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:120px;
+    height:120%;
+
+    background:rgba(255,255,255,0.25);
+
+    top:-10%;
+    left:-120px;
+
+    transform:skewX(-20deg);
+
+    transition:.6s;
+}
+
+.vision-card:hover::before{
+
+    left:120%;
+}
+
+/* HOVER */
+
+.vision-card:hover{
+
+    transform:translateY(-20px);
+
+    box-shadow:
+    0 18px 40px rgba(8,36,92,0.12);
+}
+
+/* ICON */
+
+.card-icon{
+
+    width:68px;
+    height:68px;
+
+    background:linear-gradient(
+        135deg,
+        #08245c,
+        #0d3b91
+    );
+
+    color:#fff;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    font-size:26px;
+
+    margin-bottom:22px;
+
+    box-shadow:
+    0 10px 20px rgba(8,36,92,0.18);
+}
+
+/* HEADING */
+
+.vision-card h3{
+
+    font-size:30px;
+
+    color:#08245c;
+
+    margin-bottom:18px;
+
+    font-weight:700;
+}
+
+/* TEXT */
+
+.vision-card p{
+
+    color:#2d2c2c;
+
+    line-height:1.9;
+
+    font-size:15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px){
+
+    .vision-section{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .vision-right{
+
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .vision-section{
+
+        padding:50px 5%;
+    }
+
+    .vision-left h2{
+
+        font-size:36px;
+    }
+
+    .vision-left p{
+
+        font-size:18px;
+    }
+
+    .vision-card{
+
+        padding:28px 22px;
+    }
+
+    .vision-card h3{
+
+        font-size:24px;
+    }
+
+} 
+/* ===================================== */
+/* COMPACT NOTICE SECTION */
+/* ===================================== */
+
+.notice-section-new{
+
+    width:100%;
+
+    padding:30px 7%;
+
+    background:#f5f7fb;
+}
+
+/* TOP BUTTONS */
+
+.notice-top-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:18px;
+}
+
+/* BUTTON */
+
+.notice-btn{
+
+    text-decoration:none;
+
+    background:linear-gradient(
+        135deg,
+        #08245c,
+        #08245c
+    );
+
+    color:#fff;
+
+    padding:14px 24px;
+
+    border-radius:10px;
+
+    font-size:17px;
+    font-weight:600;
+
+    transition:.3s;
+
+    box-shadow:
+    0 5px 14px rgba(217,0,47,0.12);
+}
+
+.notice-btn:hover{
+
+    background:#f4b400;
+
+    transform:translateY(-3px);
+}
+
+/* MOVING BOX */
+
+.moving-notice-box{
+
+    width:100%;
+
+    background:#fff;
+
+    border-radius:12px;
+
+    padding:14px 0;
+
+    border-left:4px solid #d9002f;
+
+    box-shadow:
+    0 5px 16px rgba(0,0,0,0.05);
+
+    overflow:hidden;
+}
+
+/* MARQUEE */
+
+.moving-notice-box marquee{
+
+    font-size:17px;
+
+    font-weight:600;
+}
+
+/* TEXT */
+
+.help-text{
+
+    color:#d9002f;
+
+    font-weight:700;
+}
+
+.number{
+
+    color:#ff3d3d;
+
+    margin-right:15px;
+}
+
+.notice-text{
+
+    color:#222;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .notice-section-new{
+
+        padding:25px 5%;
+    }
+
+    .notice-top-buttons{
+
+        flex-direction:column;
+    }
+
+    .notice-btn{
+
+        width:100%;
+
+        text-align:center;
+
+        font-size:15px;
+    }
+
+    .moving-notice-box marquee{
+
+        font-size:14px;
+    }
+
+}
+/* ===================================== */
+/* NEWS & ANNOUNCEMENT SECTION */
+/* ===================================== */
+
+.news-announcement-section{
+
+    width:100%;
+
+    padding:55px 7%;
+
+    background:#f5f7fb;
+}
+
+/* TITLE */
+
+.news-title{
+
+    text-align:center;
+
+    margin-bottom:40px;
+}
+
+.news-title span{
+
+    color:#f4b400;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+.news-title h2{
+
+    font-size:42px;
+
+    color:#08245c;
+
+    margin:10px 0;
+}
+
+.news-title p{
+
+    color:#666;
+
+    font-size:16px;
+}
+
+/* MAIN CONTAINER */
+
+.news-main-container{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+}
+
+/* LEFT NEWS */
+
+.latest-news-box{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:25px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.05);
+
+    height:650px;
+
+    overflow-y:auto;
+}
+
+/* SCROLLBAR */
+
+.latest-news-box::-webkit-scrollbar{
+
+    width:6px;
+}
+
+.latest-news-box::-webkit-scrollbar-thumb{
+
+    background:#08245c;
+
+    border-radius:20px;
+}
+
+/* TOP */
+
+.news-box-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:18px;
+}
+
+.news-box-top h3{
+
+    color:#08245c;
+
+    font-size:28px;
+}
+
+.news-box-top a{
+
+    text-decoration:none;
+
+    color:#d9002f;
+
+    font-weight:600;
+}
+
+/* NEWS ITEM */
+
+.news-item{
+
+    display:flex;
+
+    gap:18px;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #eee;
+
+    transition:.3s;
+}
+
+.news-item:hover{
+
+    transform:translateX(4px);
+}
+
+/* DATE */
+
+.news-date{
+
+    min-width:65px;
+
+    height:65px;
+
+    background:#08245c;
+
+    color:#fff;
+
+    border-radius:14px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:12px;
+
+    font-weight:600;
+}
+
+.news-date span{
+
+    font-size:24px;
+
+    line-height:1;
+}
+
+/* CONTENT */
+
+.news-content h4{
+
+    color:#08245c;
+
+    margin-bottom:6px;
+
+    font-size:18px;
+}
+
+.news-content p{
+
+    color:#666;
+
+    line-height:1.7;
+
+    font-size:14px;
+}
+
+/* RIGHT SIDE */
+
+.announcement-side{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+}
+
+/* EVENT BOX */
+
+.event-box,
+.message-box{
+
+    background:#fff;
+
+    border-radius:22px;
+
+    padding:25px;
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.05);
+}
+
+/* EVENT ITEM */
+
+.event-item{
+
+    display:flex;
+
+    gap:15px;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #eee;
+}
+
+.event-item:last-child{
+
+    border:none;
+}
+
+.event-item span{
+
+    min-width:65px;
+
+    height:65px;
+
+    background:#d9002f;
+
+    color:#fff;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    font-size:13px;
+
+    font-weight:700;
+}
+
+.event-item h4{
+
+    color:#08245c;
+
+    margin-bottom:5px;
+
+    font-size:17px;
+}
+
+.event-item p{
+
+    color:#666;
+
+    font-size:14px;
+
+    line-height:1.6;
+}
+
+/* MESSAGE */
+
+.message-box h3{
+
+    color:#08245c;
+
+    margin-bottom:15px;
+
+    font-size:28px;
+}
+
+.message-box p{
+
+    color:#555;
+
+    line-height:1.9;
+
+    font-size:15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .news-main-container{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .news-announcement-section{
+
+        padding:45px 5%;
+    }
+
+    .news-title h2{
+
+        font-size:32px;
+    }
+
+    .news-box-top h3{
+
+        font-size:24px;
+    }
+
+    .latest-news-box{
+
+        height:auto;
+    }
+
+}
+
+/* ===================================== */
+/*RESPONSIVE FOOTER */
+/* ===================================== */
+
+.main-footer{
+
+    width:100%;
+
+    background:#08245c;
+
+    padding:50px 7% 18px;
+
+    color:#fff;
+}
+
+/* CONTAINER */
+
+.footer-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:45px;
+
+    flex-wrap:wrap;
+}
+
+
+/* LEFT SIDE */
+
+
+.footer-about{
+
+    flex:1;
+
+    min-width:300px;
+
+    text-align:left;
+}
+
+/* LOGO */
+
+.footer-about img{
+
+    width:155px;
+    height:130px;
+
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    padding:5px;
+}
+
+/* TITLE */
+
+.footer-about h2{
+
+    font-size:30px;
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+    line-height:1.3;
+}
+
+/* TEXT */
+
+.footer-about p{
+
+    font-size:15px;
+
+    line-height:1.7;
+
+    color:#f1f1f1;
+}
+
+/* YELLOW TEXT */
+
+.yellow-text{
+
+    color:#f4d000 !important;
+
+    font-weight:600;
+}
+
+
+/* RIGHT SIDE */
+
+
+.footer-right{
+
+    flex:1.3;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+    min-width:420px;
+}
+
+/* COMMON */
+
+.footer-links,
+.footer-contact,
+.footer-social{
+
+    flex:1;
+}
+
+/* HEADINGS */
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3{
+
+    font-size:21px;
+
+    margin-bottom:18px;
+
+    position:relative;
+}
+
+/* UNDERLINE */
+
+.footer-links h3::after,
+.footer-contact h3::after,
+.footer-social h3::after{
+
+    content:'';
+
+    position:absolute;
+
+    width:45px;
+    height:3px;
+
+    background:#f4d000;
+
+    left:0;
+    bottom:-8px;
+
+    border-radius:20px;
+}
+
+
+/* HELPFUL LINKS */
+
+
+.footer-links ul{
+
+    list-style:none;
+}
+
+.footer-links ul li{
+
+    margin-bottom:12px;
+}
+
+.footer-links ul li a{
+
+    text-decoration:none;
+
+    color:#f1f1f1;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.footer-links ul li a:hover{
+
+    color:#f4d000;
+
+    padding-left:4px;
+}
+
+/* CONTACT */
+
+
+.footer-contact ul{
+
+    list-style:none;
+}
+
+.footer-contact ul li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+    margin-bottom:12px;
+
+    line-height:1.6;
+
+    font-size:14px;
+
+    color:#f1f1f1;
+}
+
+/* ICON */
+
+.footer-contact ul li i{
+
+    color:#ff3b3b;
+
+    font-size:15px;
+
+    margin-top:3px;
+}
+
+
+
+/* SOCIAL MEDIA */
+
+
+.footer-social ul{
+
+    list-style:none;
+}
+
+.footer-social ul li{
+
+    margin-bottom:14px;
+}
+
+.footer-social ul li a{
+
+    text-decoration:none;
+
+    color:#f1f1f1;
+
+    font-size:15px;
+
+    transition:.3s;
+}
+
+.footer-social ul li a:hover{
+
+    color:#f4d000;
+
+    padding-left:5px;
+}
+
+
+/* COPYRIGHT */
+
+
+.footer-bottom{
+
+    width:100%;
+
+    border-top:1px solid rgba(255,255,255,0.15);
+
+    margin-top:35px;
+
+    padding-top:14px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    color:#ddd;
+}
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:992px){
+
+    .footer-container{
+
+        flex-direction:column;
+    }
+
+    .footer-right{
+
+        width:100%;
+
+        min-width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .main-footer{
+
+        padding:40px 5% 15px;
+    }
+
+    .footer-about h2{
+
+        font-size:24px;
+    }
+
+    .footer-about p{
+
+        font-size:14px;
+    }
+
+    .footer-right{
+
+        flex-direction:column;
+
+        gap:28px;
+    }
+
+    .footer-links h3,
+    .footer-contact h3,
+    .footer-social h3{
+
+        font-size:20px;
+    }
+
+    .footer-links ul li a,
+    .footer-contact ul li,
+    .footer-social ul li a{
+
+        font-size:14px;
+    }
+
+    
+
+}
+
+
+
+
+/* ========================= */
+/* HERO BOTTOM BAR */ rest of responsive
+/* ========================= */
+
+@media(max-width:768px){
+
+    .hero-bottom-bar{
+
+        padding:22px 18px;
+
+        border-radius:25px 25px 0 0;
+
+        gap:18px;
+    }
+
+    .bar-box{
+
+        min-width:100%;
+
+        justify-content:flex-start;
+
+        border-right:none;
+
+        padding-right:0;
+    }
+
+}
+
+
+/* ========================= */
+/* COLLEGE INFO  */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .college-info-section{
+
+        padding:35px 5%;
+    }
+
+    .quick-links-box,
+    .latest-notice-box{
+
+        padding:18px;
+    }
+
+    .notice-card{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:10px;
+    }
+
+    .notice-date{
+
+        text-align:left;
+    }
+
+}
+
+
+/* ========================= */
+/* ABOUT GALLERY  */
+/* ========================= */
+
+@media(max-width:1000px){
+
+    .about-gallery-section{
+
+        flex-direction:column;
+
+        gap:35px;
+    }
+
+    .gallery-side,
+    .about-side{
+
+        min-width:100%;
+
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .about-gallery-section{
+
+        padding:45px 5%;
+    }
+
+    .gallery-container{
+
+        height:320px;
+    }
+
+    .gallery-overlay{
+
+        padding:20px;
+    }
+
+    .gallery-overlay h3{
+
+        padding-left:0;
+
+        text-align:center;
+
+        font-size:24px;
+    }
+
+    .gallery-overlay p{
+
+        padding-left:0;
+
+        text-align:center;
+
+        font-size:14px;
+    }
+
+    .small-title{
+
+        font-size:28px;
+    }
+
+    .about-side h2{
+
+        font-size:28px;
+    }
+
+    .about-side p{
+
+        font-size:15px;
+
+        line-height:1.8;
+    }
+
+    .about-buttons{
+
+        flex-direction:column;
+    }
+
+    .apply-btn,
+    .explore-btn{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+}
+
+
+/* ========================= */
+/* COURSES  */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .courses-section{
+
+        padding:45px 5%;
+    }
+
+    .courses-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .course-card{
+
+        padding:24px 18px;
+    }
+
+}
+
+
+/* ========================= */
+/* SEMINAR  */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .seminar-wrapper{
+
+        padding:40px 5%;
+    }
+
+    .seminar-card{
+
+        padding:30px 18px;
+    }
+
+    .seminar-card h2{
+
+        font-size:24px;
+    }
+
+    .seminar-card h1{
+
+        font-size:30px;
+
+        line-height:1.3;
+    }
+
+    .seminar-topic{
+
+        font-size:16px;
+
+        line-height:1.7;
+    }
+
+    .seminar-buttons{
+
+        flex-direction:column;
+    }
+
+    .register-btn,
+    .brochure-btn{
+
+        width:100%;
+
+        text-align:center;
+    }
+
+}
+
+
+/* ========================= */
+/* VISION */
+/* ========================= */
+
+@media(max-width:1000px){
+
+    .vision-section{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .vision-right{
+
+        width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .vision-section{
+
+        padding:50px 5%;
+    }
+
+    .vision-left h2{
+
+        font-size:34px;
+    }
+
+    .vision-left p{
+
+        font-size:18px;
+    }
+
+    .vision-card{
+
+        min-width:100%;
+
+        padding:25px 20px;
+    }
+
+    .vision-card h3{
+
+        font-size:24px;
+    }
+
+}
+
+
+/* ========================= */
+/* NOTICE  */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .notice-section-new{
+
+        padding:25px 5%;
+    }
+
+    .notice-top-buttons{
+
+        flex-direction:column;
+    }
+
+    .notice-btn{
+
+        width:100%;
+
+        text-align:center;
+
+        font-size:14px;
+    }
+
+    .moving-notice-box marquee{
+
+        font-size:14px;
+    }
+
+}
+
+
+/* ========================= */
+/* NEWS SECTION FIX */
+/* ========================= */
+
+@media(max-width:992px){
+
+    .news-main-container{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .news-announcement-section{
+
+        padding:45px 5%;
+    }
+
+    .latest-news-box{
+
+        height:auto;
+    }
+
+    .news-item{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .event-item{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+    }
+
+    .news-title h2{
+
+        font-size:30px;
+    }
+
+}
+
+
+/* ========================= */
+/* IMPORTANT WEBSITE FIX */
+/* ========================= */
+
+@media(max-width:768px){
+
+    .important-websites{
+
+        padding:40px 0;
+    }
+
+    .website-track{
+
+        animation-duration:45s;
+    }
+
+    .website-card{
+
+        width:210px;
+
+        padding:18px 14px;
+    }
+
+}
+
+
+/* ========================= */
+/* FOOTER FIX */
+/* ========================= */
+
+@media(max-width:992px){
+
+    .footer-container{
+
+        flex-direction:column;
+    }
+
+    .footer-right{
+
+        width:100%;
+
+        min-width:100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .main-footer{
+
+        padding:40px 5% 15px;
+    }
+
+    .footer-about{
+
+        width:100%;
+    }
+
+    .footer-about h2{
+
+        font-size:24px;
+    }
+
+    .footer-about p{
+
+        font-size:14px;
+    }
+
+    .footer-right{
+
+        flex-direction:column;
+
+        gap:30px;
+
+        min-width:100%;
+    }
+
+    .footer-links,
+    .footer-contact,
+    .footer-social{
+
+        width:100%;
+    }
+
+    .footer-bottom{
+
+        font-size:13px;
+
+        line-height:1.7;
+    }
+
+}
+  </style>
+</head>
+<body>
+    <!-- TOP HEADER -->
+
+  <div class="top-header">
+
+    <div class="top-left">
+
+      <span>
+        <i class="fa-solid fa-phone"></i>
+        +91 8817326967
+      </span>
+
+      <span>
+        <i class="fa-solid fa-envelope"></i>
+        info@cssgiedu.com
+      </span>
+
+    </div>
+
+    <div class="top-right">
+
+      <a href="#">Contact Us</a>
+
+      <div class="social-icons">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-youtube"></i>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+    <!-- LEFT -->
+    <div class="logo-area">
+        <img src="images/collegelogo.jpeg">
+            </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">About</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="indexthings/aboutus.html">About ourselves</a></li>
+                <li><a href="indexthings/aboutinstitue.html">About Institute</a></li>
+                <li><a href="indexthings/committee.html">Committee</a></li>
+                <li><a href="indexthings/gallery.html">Gallery</a></li>
+                <li><a href="indexthings/ourleadership.html">Our Leadership</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="indexthings/admission.html">Admission</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Academics</a> 
+            
+            <ul class="college-dropdown-menu">
+                <li><a href="images/program.pdf">Program Offered</a></li>               
+            </ul>
+        </li>
+        
+        <li class="dropdown-parent">
+            <a href="indexthings/rti.html">RTI</a>            
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Facilities</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="indexthings/campus.html">campus</a></li>
+                <li><a href="indexthings/security.html">security</a></li>
+                
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">IQAC</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="indexthings/aboutiqac.html">About IQAC</a></li>
+                <li><a href="indexthings/naac.html">NAAC</a></li>
+                <li><a href="indexthings/feedback.html">Feedback</a></li>
+               
+            </ul>
+        </li>
+       
+
+        <li class="dropdown-parent">
+            <a href="indexthings/contact.html">Contact Us</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Nirf</a>
+            
+            <ul class="college-dropdown-menu">
+                <li><a href="indexthings/aboutiqac.html">NIRF 2026</a></li> 
+            </ul>
+        </li>
+    </ul>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+
+        <a href="indexthings/login.html" class="login-btn">
+              Login
+        </a>
+         <a href="indexthings/login.html" class="result-btn" style="background-color:red; color:white;">
+            Result
+        </a>
+
+
+        <div class="naac">
+            <img src="images/naaclogo.png">
+            
+        </div>
+        
+        <div class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+};
+
+/* =========================
+   MOBILE DROPDOWN
+========================= */
+
+const dropdownParents = document.querySelectorAll(".dropdown-parent");
+
+dropdownParents.forEach((item)=>{
+
+    item.addEventListener("click", function(){
+
+        if(window.innerWidth <= 991){
+            this.classList.toggle("mobile-dropdown-open");
+        }
+
+    });
+
+});
+
+</script>
+
+
+<!-- HERO SECTION -->
+  <form class="store_herocontent"  >
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <div class="welcome-text">
+        Welcome to
+      </div>
+
+      <h1>
+        Ch. SS
+        Agriculture Institute 
+      </h1>
+
+      <h3>
+        (Autonomous College)
+      </h3>
+
+      <h2>
+        NAAC Accredited “B” Grade
+      </h2>
+
+      <p>
+        Gwalior, Madhya Pradesh - 474001
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="#" class="hero-btn blue-btn">
+          Admissions Open 2026
+        </a>
+
+        <a href="indexthings/admissionform.html" class="hero-btn yellow-btn">
+          Apply Now
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+  </form>
+  <!-- JAVASCRIPT -->
+
+ 
+
+
+    </section>
+<!-- HERO BOTTOM BAR -->
+
+<section class="hero-bottom-bar">
+
+  <div class="bar-box">
+    <i class="fa-solid fa-building-columns"></i>
+    <span>Autonomous College</span>
+  </div>
+
+  <div class="bar-box">
+    <i class="fa-solid fa-award"></i>
+    <span>NAAC “B” Grade</span>
+  </div>
+
+  <div class="bar-box">
+    <i class="fa-solid fa-graduation-cap"></i>
+    <span>Affiliated to C.S.J.M University,Kanpur & NCTE Delhi</span>
+  </div>
+
+  <div class="bar-box">
+    <i class="fa-solid fa-school"></i>
+    <span>Recognized by NCTE</span>
+  </div>
+
+  <div class="bar-box">
+    <i class="fa-solid fa-users"></i>
+    <span>Experienced Faculty</span>
+  </div>
+
+</section>
+<!-- ===================================== -->
+<!-- USEFUL LINKS + LATEST NOTICES SECTION -->
+<!-- PASTE BELOW HERO BOTTOM BAR -->
+<!-- ===================================== -->
+
+<section class="college-info-section">
+
+  <!-- QUICK LINKS -->
+
+  <div class="quick-links-box">
+
+    <div class="box-title">
+      <h2>Quick Links</h2>
+    </div>
+
+    <div class="links-list">
+
+      <a href="#">
+        <i class="fa-solid fa-file-signature"></i>
+        Online Registration / Admission Forms
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-file-lines"></i>
+        Examination Forms
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-calendar-days"></i>
+        Date Sheet / Exam Schedule
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-square-poll-vertical"></i>
+        Exam Results
+      </a>
+
+
+      <a href="#">
+        <i class="fa-solid fa-building"></i>
+        Committees
+      </a>
+
+      <a href="#">
+        <i class="fa-solid fa-phone"></i>
+        Contact Us
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- LATEST NOTICES -->
+
+  <div class="latest-notice-box">
+
+    <div class="notice-top">
+
+      <h2>Latest Notices</h2>
+
+      <button>View All</button>
+
+    </div>
+
+    <!-- NOTICE -->
+
+    <div class="notice-card">
+
+      <div class="notice-content">
+
+        <div class="notice-icon">
+          <i class="fa-solid fa-bullhorn"></i>
+        </div>
+
+        <div class="notice-text">
+
+          <h4>
+            Online Admission Open for Session 2026-27
+            <span>NEW</span>
+          </h4>
+
+          <p>Admissions are now open for all UG & PG courses.</p>
+
+        </div>
+
+      </div>
+
+      <div class="notice-date">
+        20 May 2026
+      </div>
+
+    </div>
+
+    <!-- NOTICE -->
+
+
+  </div>
+
+</section>
+<section class="about-gallery-section">
+
+    <!-- LEFT SIDE GALLERY -->
+
+    <div class="gallery-side">
+
+        <div class="gallery-container">
+
+            <img src="images/Gallery1.jpeg" class="slide active">
+            <img src="images/gallery2.jpeg" class="slide">
+            <img src="images/gallery3.jpeg" class="slide">
+            <img src="images/gallery4.jpeg" class="slide">
+            
+            <div class="gallery-overlay">
+
+                <h3>Campus Gallery</h3>
+
+                <p>
+                    Explore our vibrant campus life & infrastructure
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SIDE CONTENT -->
+
+    <div class="about-side">
+
+        <span class="small-title">Who we are</span>
+
+        <h2>
+            Ch. SS Agriculture Institute Gwalior 
+        </h2>
+
+        <p>
+            Ch. SS Agriculture Institute Gwalior, Established in 2025 at
+            Roxy Pull, Gwalior, Madhya Pradesh, stands as a
+            beacon of educational empowerment for rural students,
+            especially those from economically and socially disadvantaged
+            backgrounds.
+        </p>
+
+        <p>
+            The academy was founded to fulfill the long-cherished dream
+            of numerous philanthropists, to provide higher educational opportunities in the region.
+        </p>
+
+        <p>
+            The academy is dedicated to nurturing young minds through
+            value-based education, aiming to mold them into responsible
+            citizens and equip them with technical, conceptual and
+            human skills essential for holistic development.
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="about-buttons">
+
+           
+
+            <a href="#" class="explore-btn">
+                Explore More
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- SEMINAR CARD SECTION -->
+<!-- PASTE BELOW GALLERY SECTION -->
+<!-- ===================================== -->
+
+<section class="seminar-wrapper">
+
+    <div class="seminar-card">
+
+        <!-- TOP TITLE -->
+
+        <h2>
+            Ch. SS Agriculture Institute Gwalior
+        </h2>
+
+        <!-- SEMINAR TAG -->
+
+        <div class="seminar-tag">
+            ADMISSION OPEN
+        </div>
+
+        <!-- DATE -->
+
+        <h1>
+            <span>2026</span>-<span>2027</span>
+        </h1>
+
+        <!-- LINE -->
+
+        <div class="line"></div>
+
+        <!-- TOPIC -->
+
+        <p class="seminar-topic">
+            India's Drive Towards
+            <span>Viksit Bharat @2047</span>
+            In The Perspective of
+            Global Complexities and Challenges
+        </p>
+
+        <!-- BUTTONS -->
+
+        <div class="seminar-buttons">
+
+            <a href="indexthings/admissionform.html" class="register-btn">
+                For Admission Click Here
+            </a>
+
+            <a href="images/offlineform.pdf" class="brochure-btn">
+                Download Offline Admission form
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- OUR COURSES SECTION -->
+<!-- ===================================== -->
+
+<section class="courses-section">
+
+    <!-- TITLE -->
+
+    <div class="courses-title">
+
+        <span>Academic Programs</span>
+
+        <h2>Our Courses</h2>
+
+        <p>
+            Explore our undergraduate and postgraduate programs.
+        </p>
+
+    </div>
+
+    <!-- COURSES GRID -->
+
+    <div class="courses-container">
+
+        <!-- COURSE CARD -->
+
+        <div class="course-card">
+
+            <div class="course-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <h3>Bachelor of Arts (B.A.)</h3>
+
+            <p>
+                Comprehensive humanities and social science education.
+            </p>
+
+        </div>
+
+        <!-- COURSE CARD -->
+
+        <div class="course-card">
+
+            <div class="course-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <h3>Bachelor of Commerce (B.Com.)</h3>
+
+            <p>
+                Strong foundation in commerce, finance and business studies.
+            </p>
+
+        </div>
+
+        
+
+        <!-- COURSE CARD -->
+
+        <div class="course-card">
+
+            <div class="course-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </div>
+
+            <h3>B.Sc. Agriculture</h3>
+
+            <p>
+                Advanced agricultural studies with practical field knowledge.
+            </p>
+
+        </div>
+
+        <!-- COURSE CARD -->
+
+        <div class="course-card">
+
+            <div class="course-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <h3>B.Ed.</h3>
+
+            <p>
+                Professional teacher training and educational development.
+            </p>
+
+        </div>
+
+        <!-- COURSE CARD -->
+
+        <div class="course-card">
+
+            <div class="course-icon">
+                <i class="fa-solid fa-microscope"></i>
+            </div>
+
+            <h3>Postgraduate Courses</h3>
+
+            <p>
+                M.A., M.Sc. and Agriculture postgraduate programs.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- VISION MISSION SECTION -->
+<!-- ===================================== -->
+
+<section class="vision-section">
+
+    <!-- LEFT SIDE -->
+
+    <div class="vision-left">
+
+        <span class="small-heading">
+            OUR VALUES
+        </span>
+
+        <h2>
+            Building Future <br>
+            Through Education
+        </h2>
+
+        <p>
+            Clear thinking makes a bright future.
+        </p>
+
+    </div>
+
+    <!-- RIGHT SIDE CARDS -->
+
+    <div class="vision-right">
+
+        <!-- VISION CARD -->
+
+        <div class="vision-card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-eye"></i>
+            </div>
+
+            <h3>OUR VISION</h3>
+
+            <p>
+                The four most important necessities of man are food,
+                clothing, shelter and education which convert a man into
+                a human being. Education is a powerful tool through which
+                we can combat cut-throat competition that we are constantly
+                facing. With India emerging as a soon-to-be superpower,
+                the importance of education is ever-rising.
+            </p>
+
+        </div>
+
+        <!-- MISSION CARD -->
+
+        <div class="vision-card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-bullseye"></i>
+            </div>
+
+            <h3>OUR MISSION</h3>
+
+            <p>
+                To develop the young generation with active and creative
+                minds, a sense of understanding And compassion for others,
+                and the courage to act on their belief. We stress the total
+                development of each student: spiritual moral, intellectual,
+                social, emotional, and physical
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- COMPACT MOVING NOTICE SECTION -->
+<!-- ===================================== -->
+
+<section class="notice-section-new">
+
+    <!-- TOP BUTTONS -->
+
+    <div class="notice-top-buttons">
+
+        <a href="#" class="notice-btn">
+            New Admission Registration (WRN) 2025-26
+        </a>
+
+        <a href="#" class="notice-btn">
+            Even Semester Back Paper Exam Form 2025-26
+        </a>
+
+    </div>
+
+    <!-- MOVING HELPLINE -->
+
+    <div class="moving-notice-box">
+
+        <marquee behavior="scroll"
+                 direction="left"
+                 scrollamount="5">
+
+            <span class="help-text">
+                HelpLine No:
+            </span>
+
+            <span class="number">
+                +91-9411439020, 090453 45343
+            </span>
+
+            <span class="notice-text">
+                📌👉 Admission Open Session 2025-26.
+            </span>
+
+        </marquee>
+
+    </div>
+
+</section>
+<!-- ===================================== -->
+<!-- NEWS & ANNOUNCEMENT SECTION -->
+<!-- PASTE BELOW MOVING NOTICE SECTION -->
+<!-- ===================================== -->
+
+<section class="news-announcement-section">
+
+    <!-- SECTION TITLE -->
+
+    <div class="news-title">
+
+        <span>Latest Updates</span>
+
+        <h2>News & Announcements</h2>
+
+        <p>
+            Stay updated with the latest news, events and campus announcements.
+        </p>
+
+    </div>
+
+    <!-- MAIN CONTAINER -->
+
+    <div class="news-main-container">
+
+        <!-- LEFT NEWS SIDE -->
+
+        <div class="latest-news-box">
+
+            <!-- TOP -->
+
+            <div class="news-box-top">
+
+                <h3>Latest News</h3>
+
+                <a href="#">View All</a>
+
+            </div>
+
+            <!-- NEWS ITEM -->
+
+            <div class="news-item">
+
+                <div class="news-date">
+                    <span>01</span>
+                    JUN
+                </div>
+
+                <div class="news-content">
+
+                    <h4>Admissions open</h4>
+
+                    <p>
+                        For 2026 batch
+                    </p>
+
+                </div>
+
+            </div>
+
+       
+          
+           
+
+           
+
+            <!-- NEWS ITEM -->
+
+            <div class="news-item">
+
+                <div class="news-date">
+                    <span>20</span>
+                    JUN
+                </div>
+
+                <div class="news-content">
+
+                    <h4>Classes Start</h4>
+
+                    <p>
+                        CLasses will start form 20 june.    
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="announcement-side">
+
+            <!-- UPCOMING EVENTS -->
+
+            <div class="event-box">
+
+                <div class="news-box-top">
+
+                    <h3>Upcoming Events</h3>
+
+                </div>
+
+                <div class="event-item">
+
+                    <span>10 JUN</span>
+
+                    <div>
+                        <h4>Workshop on Entrepreneurship</h4>
+                        <p>One day entrepreneurship workshop.</p>
+                    </div>
+
+                </div>
+
+                <div class="event-item">
+
+                    <span>15 JUN</span>
+
+                    <div>
+                        <h4>Annual Cultural Fest</h4>
+                        <p>Preparations for annual cultural fest.</p>
+                    </div>
+
+                </div>
+
+                <div class="event-item">
+
+                    <span>20 JUN</span>
+
+                    <div>
+                        <h4>Parent Teacher Meeting</h4>
+                        <p>Meeting regarding student performance.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- MESSAGE BOX -->
+
+            <div class="message-box">
+
+                <h3>Principal's Message</h3>
+
+                <p>
+                    “Our goal is to empower students with knowledge,
+                    values and skills for a brighter future.”
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================== -->
+<!-- RESPONSIVE FOOTER -->
+<!-- ===================================== -->
+
+<footer class="main-footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="footer-about">
+
+            <!-- LOGO -->
+
+            <img src="/CSSEA/web/images/cssea logo.png.jpeg" alt="College Logo">
+
+            <!-- TITLE -->
+
+
+            <h2>
+                Ch.S S Agriculture Institute
+            </h2>
+
+            <!-- TEXT -->
+
+            <p class="yellow-text">
+                (An Autonomous College)
+            </p>
+
+            <p>
+                “B” Grade NAAC Accredited College
+            </p>
+
+            <p>
+               Roxy pull,Gwalior,Madhya Pradesh(474001)
+            </p>
+
+            <p>
+                Affiliated to C.S.J.M University,
+                Kanpur & NCTE Delhi
+            </p>
+
+        </div>
+        <!-- RIGHT SIDE -->
+
+        <div class="footer-right">
+
+            <!-- HELPFUL LINKS -->
+
+            <div class="footer-links">
+
+                <h3>Helpful Links</h3>
+
+                <ul>
+
+                    <li><a href="#">About us</a></li>
+
+                    <li><a href="#">Home</a></li>
+
+                    <li><a href="#">Admission</a></li>
+
+                    <li><a href="#">Examination</a></li>
+
+                    <li><a href="#">News & Article</a></li>
+
+                </ul>
+
+            </div>
+
+            <!-- GET IN TOUCH -->
+
+            <div class="footer-contact">
+
+                <h3>Get in touch</h3>
+
+                <ul>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        Ch.S S Agriculture Institute ,Gwalior,Madhya Pradesh(474001)
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        info@cssgiedu.co
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        cssgijaswantnagar@gmail.com
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 88173 26967
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        +91 75666 34015 
+                    </li>
+
+                </ul>
+
+
+            </div>
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="footer-social">
+
+                <h3>Social Media</h3>
+
+                <ul>
+
+                    <li><a href="#">YouTube</a></li>
+
+                    <li><a href="#">Instagram</a></li>
+
+                    <li><a href="#">WhatsApp</a></li>
+
+                    <li><a href="#">Twitter</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        © 2026 Ch. SS Agriculture Institute Gwalior.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<!-- ================================================================================================================================= -->
+  <script>
+
+    // SEARCH ICON CLICK
+
+    const searchIcon = document.querySelector(".search");
+
+    searchIcon.addEventListener("click", () => {
+      alert("Search Button Clicked");
+    });
+
+  </script>
+  <script>
+
+const slides = document.querySelectorAll(".slide");
+
+let current = 0;
+
+function changeSlide(){
+
+    slides.forEach(slide=>{
+        slide.classList.remove("active");
+    });
+
+    slides[current].classList.add("active");
+
+    current++;
+
+    if(current >= slides.length){
+        current = 0;
+    }
+
+}
+
+setInterval(changeSlide, 4000);
+
+
+
+const menuToggle = document.getElementById("menu-toggle");
+
+const navMenu = document.querySelector(".nav-menu");
+
+menuToggle.onclick = () =>{
+
+    navMenu.classList.toggle("active");
+
+}
+
+
+
+</script>
+
+
+</body>
+</html>

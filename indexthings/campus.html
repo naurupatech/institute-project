@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<!--
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+-->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Campus - Ch. Sughar Singh Educational Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Poppins', sans-serif; font-size: 14px; color: #222; background: #fdfdfd; }
+
+    
+       /* =========================
+       TOP HEADER
+    ========================== */
+
+    .top-header{
+      width:100%;
+      background:#08296d;
+      padding:10px 6%;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .top-left,
+    .top-right{
+      display:flex;
+      align-items:center;
+      gap:25px;
+      flex-wrap:wrap;
+    }
+
+    .top-header span,
+    .top-header a{
+      color:#ffffff;
+      font-size:14px;
+      font-weight:500;
+    }
+
+    .top-header i{
+      margin-right:7px;
+    }
+
+    .social-icons{
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+
+    .social-icons i{
+      transition:0.3s;
+      cursor:pointer;
+      color:white;
+    }
+
+    .social-icons i:hover{
+      transform:translateY(-2px);
+    }
+
+    a{
+    text-decoration:none;
+}
+
+li{
+    list-style:none;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    width:100%;
+    background:#ffffff;
+    padding:18px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    z-index:1000;
+    box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.logo-area{
+    width:25%;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-area img{
+      width:150px;
+    height:70px;
+    object-fit:contain;
+}
+
+.logo-area h2{
+    font-size:20px;
+    color:#111;
+    font-weight:700;
+    white-space:nowrap;
+}
+
+/* =========================
+   CENTER NAV LINKS
+========================= */
+
+.nav-links{
+    width:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:35px;
+}
+
+.nav-links > li{
+    position:relative;
+}
+
+/* MAIN LINKS */
+
+.nav-links > li > a{
+    color:#08296d;
+    font-size:16px;
+    font-weight:600;
+    position:relative;
+    transition:0.3s;
+    padding:10px 0;
+    white-space:nowrap;
+}
+
+/* HOVER EFFECT */
+
+.nav-links > li > a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:0%;
+    height:3px;
+    background:#f2b705;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.nav-links > li:hover > a{
+    color:#f2b705;
+}
+
+.nav-links > li:hover > a::after{
+    width:100%;
+}
+
+/* =========================
+   DROPDOWN
+========================= */
+
+.college-dropdown-menu{
+    position:absolute;
+    top:140%;
+    left:0;
+    width:240px;
+    background:#ffffff;
+    border-radius:18px;
+    padding:14px 0;
+    box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+    opacity:0;
+    visibility:hidden;
+    transform:translateY(15px);
+
+    transition:0.35s;
+}
+
+/* SHOW ON HOVER */
+
+.nav-links li:hover .college-dropdown-menu{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+    top:120%;
+}
+
+/* SUB LINKS */
+
+.college-dropdown-menu li a{
+    display:block;
+    padding:14px 24px;
+    color:#08296d;
+    font-size:15px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.college-dropdown-menu li a:hover{
+    background:#f5f7ff;
+    color:#f2b705;
+    padding-left:32px;
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.nav-right{
+    width:25%;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:20px;
+}
+
+.login-btn{
+    background:#08296d;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background:#f2b705;
+    color:#000;
+    transform:translateY(-2px);
+}
+
+.naac{
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.naac img{
+   width:100px;
+    height:80px;
+}
+
+.naac span{
+    font-size:15px;
+    font-weight:600;
+    color:#111;
+    white-space:nowrap;
+}
+
+/* =========================
+   MOBILE MENU BUTTON
+========================= */
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    color:#08296d;
+    cursor:pointer;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .nav-links{
+        gap:24px;
+    }
+
+    .nav-links > li > a{
+        font-size:15px;
+    }
+
+}
+
+@media(max-width:991px){
+
+    .navbar{
+        padding:18px 6%;
+    }
+
+    .logo-area{
+        width:auto;
+    }
+
+    .nav-right{
+        width:auto;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .naac{
+        display:none;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:#ffffff;
+        flex-direction:column;
+        align-items:flex-start;
+        justify-content:flex-start;
+        padding:25px 6%;
+        gap:5px;
+        display:none;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links > li{
+        width:100%;
+    }
+
+    .nav-links > li > a{
+        display:block;
+        width:100%;
+        padding:15px 0;
+    }
+
+    /* MOBILE DROPDOWN */
+
+    .college-dropdown-menu{
+        position:relative;
+        width:100%;
+        top:0;
+        left:0;
+        opacity:1;
+        visibility:visible;
+        transform:none;
+        box-shadow:none;
+        border-radius:0;
+        padding:0;
+        margin-top:5px;
+        display:none;
+    }
+
+    .nav-links li:hover .college-dropdown-menu{
+        top:0;
+    }
+
+    .nav-links li.mobile-dropdown-open .college-dropdown-menu{
+        display:block;
+    }
+
+    .college-dropdown-menu li a{
+        padding:14px 18px;
+        background:#f8f9ff;
+        border-radius:10px;
+        margin-bottom:6px;
+    }
+
+}
+
+    
+       /* HERO */
+
+    .hero{
+      width:100%;
+      min-height:10px;
+      background:
+      linear-gradient(rgba(0,20,60,0.75),rgba(0,20,60,0.75)),
+      url('https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=1200&auto=format&fit=crop');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      align-items:center;
+      padding:60px 6%;
+      color:#fff;
+    }
+
+    .hero-content h1{
+      font-size:48px;
+      margin-bottom:15px;
+    }
+
+    .hero-content p{
+      font-size:16px;
+      max-width:600px;
+      line-height:1.8;
+    }
+    .yellow-about{
+  color:#ffcc00;
+  font-weight:600;
+}
+
+
+    /* MAIN CONTENT WRAPPER */
+    .main-content {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 40px 30px 20px 30px;
+   
+    }
+
+    /* 4-COLUMN METRICS STRIP */
+    .metrics-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #fff;
+      border: 1px solid #e5e5e5;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .metric-box {
+      display: flex; align-items: center; gap: 14px;
+      padding: 24px 18px;
+      border-right: 1px solid #e5e5e5;
+    }
+    .metric-box:last-child { border-right: none; }
+    .metric-box i { font-size: 26px; color: #0d1b3e; width: 35px; text-align: center; }
+    .metric-val h3 { font-size: 18px; font-weight: 700; color: #c8922a; line-height: 1.2; }
+    .metric-val p { font-size: 12px; color: #555; white-space: nowrap; font-weight: 500; }
+
+    /* CAMPUS LIFE HEADINGS */
+    .section-center-title { text-align: center; margin-bottom: 24px; }
+    .section-center-title h2 { font-size: 22px; font-weight: 700; color: #0d1b3e; }
+    .section-center-title p { font-size: 13px; color: #666; margin-top: 4px; }
+
+    .campus-life-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+      margin-bottom: 50px;
+    }
+    .life-card-item {
+      background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+    }
+    .life-card-item img { width: 100%; height: 140px; object-fit: cover; display: block; }
+    .life-card-item .item-lbl {
+      padding: 12px; text-align: center; font-size: 12.5px; font-weight: 600; color: #111;
+      background: #fff; border-top: 1px solid #f0f0f0;
+    }
+
+    /* BOTTOM PANEL GRID SYSTEM */
+    .horizontal-panel-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1.55fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+      margin-bottom: 20px;
+    }
+    
+    .design-card-box {
+      background: #fff;
+      border: 1px solid #dedede;
+      border-radius: 8px;
+      padding: 22px 24px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+      height: 235px; 
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .design-card-box .box-header-title {
+      font-size: 15px; font-weight: 700; color: #0d1b3e; margin-bottom: 16px; position: relative;
+    }
+    .design-card-box .orange-line {
+      width: 28px; height: 3px; background: #c8922a; margin-top: 5px; border-radius: 2px;
+    }
+
+    /* Box 1: Campus Highlights Lists */
+    .highlights-inner-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px 16px;
+      z-index: 2;
+    }
+    .highlight-bullet-row {
+      display: flex; align-items: flex-start; gap: 8px; font-size: 12px; color: #444; line-height: 1.4;
+    }
+    .highlight-bullet-row i { color: #c8922a; font-size: 12.5px; margin-top: 2px; flex-shrink: 0; }
+    
+    .highlights-bg-sketch {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 65px;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/e/e4/Architecture_blueprint_building_sketch_wireframe.png') bottom center/contain no-repeat;
+      opacity: 0.035; pointer-events: none; z-index: 1;
+    }
+
+    /* Box 2: Virtual Campus Tour Box Grid Split */
+    .tour-card-wrapper {
+      height: 235px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #dedede;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+    }
+    .tour-left-info {
+      background: #0d1b3e; color: #fff; padding: 24px;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .tour-left-info h3 { font-size: 15px; font-weight: 700; line-height: 1.3; }
+    .tour-left-info .orange-line { width: 28px; height: 3px; background: #c8922a; margin: 5px 0 12px 0; border-radius: 2px; }
+    .tour-left-info p { font-size: 11.5px; color: #b8c1d6; line-height: 1.5; margin-bottom: 16px; }
+    
+    .tour-white-btn {
+      background: #fff; color: #0d1b3e; border: none; padding: 9px 14px; border-radius: 4px;
+      font-size: 11.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      width: fit-content; text-decoration: none; transition: background 0.2s;
+    }
+    .tour-white-btn:hover { background: #f0f0f0; }
+    
+    .tour-right-media-frame {
+      position: relative;
+      background: linear-gradient(to right, #0d1b3e 0%, rgba(13,27,62,0.1) 35%), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500&q=80') center/cover no-repeat;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .tour-circular-play {
+      width: 46px; height: 46px; border: 2px solid #fff; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px;
+      background: rgba(0,0,0,0.2); cursor: pointer; backdrop-filter: blur(1px); transition: transform 0.2s;
+    }
+
+    /* Box 3: Photo Gallery element block */
+    .gallery-image-matrix {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 12px;
+    }
+    .gallery-image-matrix img { width: 100%; height: 50px; object-fit: cover; border-radius: 4px; display: block; }
+    .view-gallery-action-link {
+      text-align: center; color: #0d1b3e; font-size: 12px; font-weight: 600; text-decoration: none;
+      margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+
+    
+      /* FOOTER */
+
+    footer{
+      background:#071d49;
+      color:#fff;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+    }
+@media(max-width:1100px){
+
+  .about-modern-wrapper{
+    grid-template-columns:1fr;
+  }
+
+  .about-left{
+    text-align:center;
+  }
+
+  .modern-stats{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .about-left h2{
+    font-size:28px;
+  }
+
+  .about-center img{
+    height:300px;
+  }
+
+  .modern-stats{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+}
+
+@media(max-width:500px){
+
+  .modern-stats{
+    grid-template-columns:1fr;
+  }
+
+  .about-left h2{
+    font-size:24px;
+  }
+
+}
+    /* RESPONSIVE */
+
+    @media(max-width:992px){
+
+      .about-wrapper{
+        grid-template-columns:1fr;
+      }
+
+      header{
+        justify-content:center;
+        gap:20px;
+      }
+
+      nav{
+        justify-content:center;
+      }
+
+      .hero-content h1{
+        font-size:38px;
+      }
+    }
+
+    @media(max-width:768px){
+
+      .hero{
+        text-align:center;
+        justify-content:center;
+      }
+
+      .hero-content h1{
+        font-size:32px;
+      }
+
+      .section-title{
+        font-size:30px;
+      }
+
+      .logo{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      nav{
+        gap:14px;
+      }
+    }
+
+    @media(max-width:500px){
+
+      .hero-content h1{
+        font-size:26px;
+      }
+
+      .section-title{
+        font-size:24px;
+      }
+
+      .top-bar{
+        justify-content:center;
+        text-align:center;
+      }
+
+      .login-btn{
+        width:100%;
+        text-align:center;
+      }
+    }
+    
+    /* ================= FOOTER ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterMainWrapper{
+    width:100%;
+    background:#072566;
+    color:#fff;
+    padding:30px 6% 14px;
+}
+
+/* FOOTER CONTAINER */
+
+.chSugharSinghEducationalAcademyCompactFooterContentArea{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    flex-wrap:wrap;
+    gap:35px;
+    text-align: left;
+}
+
+/* ================= LEFT SIDE ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterLeftSection{
+    flex:1.7;
+    min-width:280px;
+}
+
+
+
+.chSugharSinghEducationalAcademyCompactFooterLogoBox img{
+    
+    width:155px;
+    height:130px;
+
+    margin-bottom:18px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    padding:5px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterInstituteTitle{
+    font-size:28px;
+    line-height:1.3;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterAutonomousText{
+    color:#ffd600;
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterDescriptionText{
+    font-size:14px;
+    line-height:1.9;
+    color:#f1f1f1;
+}
+
+/* ================= COMMON COLUMN ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterColumn{
+    flex:1;
+    min-width:160px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterHeading{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:20px;
+    position:relative;
+    display:inline-block;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterHeading::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-7px;
+    width:45px;
+    height:3px;
+    background:#ffd600;
+    border-radius:10px;
+}
+
+/* ================= LINKS ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterLinks{
+    list-style:none;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li{
+    margin-bottom:12px;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li a{
+    text-decoration:none;
+    color:#fff;
+    font-size:14px;
+    transition:0.3s ease;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterLinks li a:hover{
+    color:#ffd600;
+    padding-left:4px;
+}
+
+/* ================= CONTACT ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterContactItem{
+    display:flex;
+    align-items:flex-start;
+    gap:12px;
+    margin-bottom:14px;
+    font-size:13px;
+    line-height:1.7;
+}
+
+.chSugharSinghEducationalAcademyCompactFooterContactItem i{
+    color:#ff4a4a;
+    font-size:14px;
+    margin-top:4px;
+}
+
+/* ================= BOTTOM ================= */
+
+.chSugharSinghEducationalAcademyCompactFooterBottomBar{
+    width:100%;
+    border-top:1px solid rgba(255,255,255,0.12);
+    margin-top:28px;
+    padding-top:14px;
+    text-align:center;
+    font-size:13px;
+    color:#f2f2f2;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:992px){
+
+    .chSugharSinghEducationalAcademyCompactFooterContentArea{
+        flex-direction:column;
+        gap:28px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .chSugharSinghEducationalAcademyCompactFooterMainWrapper{
+        padding:25px 5% 12px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterInstituteTitle{
+        font-size:23px;
+    }
+
+    .chSugharSinghEducationalAcademyCompactFooterHeading{
+        font-size:18px;
+    }
+
+}    
+
+
+  </style>
+  </head>
+  <body>
+
+              <!-- TOP HEADER -->
+
+  <div class="top-header">
+
+    <div class="top-left">
+
+      <span>
+        <i class="fa-solid fa-phone"></i>
+        +91 8817326967
+      </span>
+
+      <span>
+        <i class="fa-solid fa-envelope"></i>
+        info@cssgiedu.com
+      </span>
+
+    </div>
+
+    <div class="top-right">
+
+      <a href="#">Contact Us</a>
+
+      <div class="social-icons">
+
+        <i class="fa-brands fa-facebook-f"></i>
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-youtube"></i>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+<!-- =========================
+     NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+    <!-- LEFT -->
+    <div class="logo-area">
+        <img src="images/collegelogo.jpeg">
+        <h2></h2>
+    </div>
+
+    <!-- CENTER -->
+    <ul class="nav-links" id="navLinks">
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">About</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutus.html">About ourselves</a></li>
+                <li><a href="aboutinstitue.html">About Institute</a></li>
+                <li><a href="committee.html">Committee</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="ourleadership.html">Our Leadership</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="admission.html">Admission</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Academics</a> 
+            <ul class="college-dropdown-menu">
+                <li><a href="images/program.pdf">Program Offered</a></li>               
+            </ul>
+        </li>
+        
+        <li class="dropdown-parent">
+            <a href="rti.html">RTI</a>            
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Facilities</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="campus.html" style="background-color:blue; color:white;">campus</a></li>
+                <li><a href="security.html">security</a></li>
+                
+            </ul>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">IQAC</a>
+
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">About IQAC</a></li>
+                <li><a href="naac.html">NAAC</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+               
+            </ul>
+        </li>
+       
+
+        <li class="dropdown-parent">
+            <a href="contact.html">Contact Us</a>
+        </li>
+
+        <li class="dropdown-parent">
+            <a href="#">Nirf</a>
+            
+            <ul class="college-dropdown-menu">
+                <li><a href="aboutiqac.html">NIRF 2026</a></li> 
+            </ul>
+        </li>
+    </ul>
+
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+
+        <a href="login.html" class="login-btn">
+            Login
+        </a>
+
+        <div class="naac">
+            <img src="images/naaclogo.png">
+            <span></span>
+        </div>
+
+        <div class="menu-btn" id="menuBtn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.onclick = () => {
+    navLinks.classList.toggle("active");
+};
+
+/* =========================
+   MOBILE DROPDOWN
+========================= */
+
+const dropdownParents = document.querySelectorAll(".dropdown-parent");
+
+dropdownParents.forEach((item)=>{
+
+    item.addEventListener("click", function(){
+
+        if(window.innerWidth <= 991){
+            this.classList.toggle("mobile-dropdown-open");
+        }
+
+    });
+
+});
+
+</script>
+
+<!-- ===================  hero section ===============-->
+ 
+   <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>Campus</h1>
+
+    <p>
+  Home > <span class="yellow-about">Facilites</span>
+</p>
+    </div>
+
+  </section>
+
+  <div class="main-content">
+
+    <div class="metrics-row">
+      <div class="metric-box">
+        <i class="fas fa-map-marked-alt"></i>
+        <div class="metric-val ">
+          <h3>25+</h3>
+          <p>Acres of Green Campus</p>
+        </div>
+      </div>
+      <div class="metric-box">
+        <i class="fas fa-tree"></i>
+        <div class="metric-val">
+          <h3>1000+</h3>
+          <p>Trees Planted</p>
+        </div>
+      </div>
+      <div class="metric-box">
+        <i class="fas fa-users"></i>
+        <div class="metric-val">
+          <h3>3000+</h3>
+          <p>Happy Students</p>
+        </div>
+      </div>
+      <div class="metric-box">
+        <i class="fas fa-dumbbell"></i>
+        <div class="metric-val">
+          <h3>10+</h3>
+          <p>Sports Facilities</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-center-title">
+      <h2>Campus Life</h2>
+      <p>A perfect blend of academics, activities and holistic development.</p>
+    </div>
+
+    <div class="campus-life-grid">
+      <div class="life-card-item">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=400&q=80" alt="Student Life">
+        <div class="item-lbl">Student Life</div>
+      </div>
+      <div class="life-card-item">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=400&q=80" alt="Environment">
+        <div class="item-lbl">Green &amp; Serene Environment</div>
+      </div>
+      <div class="life-card-item">
+        <img src="https://images.unsplash.com/photo-1505666287802-931dc83948e9?w=400&q=80" alt="Sports">
+        <div class="item-lbl">Sports &amp; Recreation</div>
+      </div>
+      <div class="life-card-item">
+        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=400&q=80" alt="Classrooms">
+        <div class="item-lbl">Learning Beyond Classrooms</div>
+      </div>
+      <div class="life-card-item">
+        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&q=80" alt="Cultural Events">
+        <div class="item-lbl">Events &amp; Cultural Activities</div>
+      </div>
+    </div>
+
+    <div class="horizontal-panel-grid">
+      
+      <div class="design-card-box">
+        <div class="box-header-title">
+          Campus Highlights
+          <div class="orange-line"></div>
+        </div>
+        <div class="highlights-inner-grid">
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Modern infrastructure with state-of-the-art facilities</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Medical center and first-aid facility</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Safe, secure and ragging-free campus</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Transport facility available</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Fully Wi-Fi enabled campus</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Ample parking space</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Hostel facilities for boys and girls</span></div>
+          <div class="highlight-bullet-row"><i class="fas fa-check-circle"></i> <span>Cafeteria with hygienic food</span></div>
+        </div>
+        <div class="highlights-bg-sketch"></div>
+      </div>
+
+      <div>
+        <div class="tour-card-wrapper">
+          <div class="tour-left-info">
+            <h3>Virtual Campus Tour</h3>
+            <div class="orange-line"></div>
+            <p>Explore our beautiful campus from the comfort of your home.</p>
+            <a href="#" class="tour-white-btn">Take Virtual Tour &nbsp;<i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="tour-right-media-frame">
+            <div class="tour-circular-play"><i class="fas fa-play"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="design-card-box">
+        <div class="box-header-title">
+          Photo Gallery
+          <div class="orange-line"></div>
+        </div>
+        <div class="gallery-image-matrix">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=150&q=80" alt="Matrix Thumb 1">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=150&q=80" alt="Matrix Thumb 2">
+          <img src="https://images.unsplash.com/photo-1505666287802-931dc83948e9?w=150&q=80" alt="Matrix Thumb 3">
+          <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=150&q=80" alt="Matrix Thumb 4">
+          <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=150&q=80" alt="Matrix Thumb 5">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=150&q=80" alt="Matrix Thumb 6">
+        </div>
+        <a href="#" class="view-gallery-action-link">View Full Gallery &nbsp;<i class="fas fa-arrow-right"></i></a>
+      </div>
+
+    </div>
+  </div>
+
+    
+<footer class="chSugharSinghEducationalAcademyCompactFooterMainWrapper">
+
+    <div class="chSugharSinghEducationalAcademyCompactFooterContentArea">
+
+        <!-- LEFT SECTION -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterLeftSection">
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterLogoBox">
+                <img src="images/collegelogo.jpeg" alt="">
+            </div>
+
+            <h1 class="chSugharSinghEducationalAcademyCompactFooterInstituteTitle">
+                Ch.S S Agriculture Institute
+            </h1>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterAutonomousText">
+                (An Autonomous College)
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterDescriptionText">
+                “B” Grade NAAC Accredited College <br>
+                 <br>
+                Affiliated to C.S.J.M University,
+                Kanpur & NCTE Delhi
+            </div>
+
+        </div>
+
+        <!-- HELPFUL LINKS -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Helpful Links
+            </h3>
+
+            <ul class="chSugharSinghEducationalAcademyCompactFooterLinks">
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Admission</a></li>
+                <li><a href="#">Examination</a></li>
+                <li><a href="#">News & Article</a></li>
+            </ul>
+
+        </div>
+
+        <!-- CONTACT -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Get in touch
+            </h3>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>
+                  
+                        Ch.S S Agriculture Institute ,Gwalior,Madhya Pradesh(474001)
+                </span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-envelope"></i>
+                <span>info@cssgiedu.co</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-envelope"></i>
+                <span>cssgijaswantnagar@gmail.com</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 88173 26967</span>
+            </div>
+
+            <div class="chSugharSinghEducationalAcademyCompactFooterContactItem">
+                <i class="fa-solid fa-phone"></i>
+                <span>+91 75666 34015</span>
+            </div>
+
+        </div>
+
+        <!-- SOCIAL -->
+
+        <div class="chSugharSinghEducationalAcademyCompactFooterColumn">
+
+            <h3 class="chSugharSinghEducationalAcademyCompactFooterHeading">
+                Social Media
+            </h3>
+
+            <ul class="chSugharSinghEducationalAcademyCompactFooterLinks">
+                <li><a href="#">YouTube</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">WhatsApp</a></li>
+                <li><a href="#">Twitter</a></li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- BOTTOM BAR -->
+
+    <div class="chSugharSinghEducationalAcademyCompactFooterBottomBar">
+        © 2026 Ch.S S Agriculture Insitute. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+
+
+  </body>
+  </html>
